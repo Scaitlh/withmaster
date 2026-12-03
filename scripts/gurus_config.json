@@ -1,0 +1,253 @@
+[
+  {
+    "id": "warren-buffett",
+    "name": "沃伦·巴菲特",
+    "nameEn": "Warren Buffett",
+    "firm": "伯克希尔·哈撒韦",
+    "firmQuery": "BERKSHIRE HATHAWAY INC",
+    "cik": "1067983",
+    "tags": [
+      "价值型投资",
+      "高集中度投资"
+    ],
+    "bio": "沃伦·巴菲特，被称为「奥马哈先知」，伯克希尔·哈撒韦董事长兼 CEO。他把一家濒临倒闭的纺织厂变成跨国投资集团，年度股东信被视为价值投资的圣经。",
+    "strategy": "以合理价格买入拥有持久护城河与稳定现金流的优质公司，长期集中持有，强调安全边际与能力圈。"
+  },
+  {
+    "id": "ray-dalio",
+    "name": "瑞·达利欧",
+    "nameEn": "Ray Dalio",
+    "firm": "桥水基金",
+    "firmQuery": "Bridgewater Associates LP",
+    "cik": "1350694",
+    "tags": [
+      "宏观对冲",
+      "资产配置"
+    ],
+    "bio": "瑞·达利欧创立桥水联合基金，是全球最大对冲基金之一的掌舵人，以「债务周期」与「全天候」资产配置框架闻名。",
+    "strategy": "基于宏观周期与风险平价做跨资产配置，追求在不同经济环境下都能稳定收益。"
+  },
+  {
+    "id": "jim-simons",
+    "name": "吉姆·西蒙斯",
+    "nameEn": "Jim Simons",
+    "firm": "文艺复兴科技",
+    "firmQuery": "RENAISSANCE TECHNOLOGIES LLC",
+    "cik": "1037389",
+    "tags": [
+      "量化投资"
+    ],
+    "bio": "吉姆·西蒙斯是数学家、文艺复兴科技创始人，其大奖章基金以系统化量化交易创造了传奇业绩。",
+    "strategy": "用大规模统计模型与海量数据捕捉短期价格无效性，高度分散、频繁调仓。"
+  },
+  {
+    "id": "ken-griffin",
+    "name": "肯·格里芬",
+    "nameEn": "Ken Griffin",
+    "firm": "城堡投资",
+    "firmQuery": "CITADEL ADVISORS LLC",
+    "cik": "1423053",
+    "tags": [
+      "多策略",
+      "量化投资"
+    ],
+    "bio": "肯·格里芬创立 Citadel，全球领先的多策略对冲基金，同时旗下 Citadel Securities 是主要做市商。",
+    "strategy": "跨股票、固收、大宗商品的多策略组合，结合基本面与量化信号。"
+  },
+  {
+    "id": "steve-cohen",
+    "name": "史蒂夫·科恩",
+    "nameEn": "Steve Cohen",
+    "firm": "Point72资产管理",
+    "firmQuery": "Point72 Asset Management LP",
+    "cik": "1603466",
+    "tags": [
+      "特殊机会",
+      "事件驱动"
+    ],
+    "bio": "史蒂夫·科恩创立 SAC Capital，后成立 Point72 Asset Management，以高强度基本面研究和快速交易著称。",
+    "strategy": "事件驱动与特殊机会投资，密集调研、快速反应，持仓高度分散。"
+  },
+  {
+    "id": "david-tepper",
+    "name": "大卫·泰珀",
+    "nameEn": "David Tepper",
+    "firm": "阿帕卢萨资产管理",
+    "firmQuery": "APPALOOSA MANAGEMENT LP",
+    "cik": "1656456",
+    "tags": [
+      "逆势投资",
+      "特殊机会"
+    ],
+    "bio": "大卫·泰珀创立 Appaloosa Management，以 2008 年金融危机中重仓银行股获利闻名，风格大胆逆向。",
+    "strategy": "逆向押注被市场错杀的资产， concentrating 在少数高确信度的困境反转机会上。"
+  },
+  {
+    "id": "bill-ackman",
+    "name": "比尔·阿克曼",
+    "nameEn": "Bill Ackman",
+    "firm": "潘兴广场资本",
+    "firmQuery": "Pershing Square Capital Management LP",
+    "cik": "1336528",
+    "tags": [
+      "激进型投资",
+      "高集中度投资"
+    ],
+    "bio": "比尔·阿克曼创立 Pershing Square Capital，以激进主义投资与公开喊话推动公司变革著称。",
+    "strategy": "集中持有少数优质但被低估的公司，通过积极干预推动价值释放。"
+  },
+  {
+    "id": "daniel-loeb",
+    "name": "丹尼尔·勒布",
+    "nameEn": "Daniel Loeb",
+    "firm": "第三点资本",
+    "firmQuery": "THIRD POINT LLC",
+    "cik": "1040273",
+    "tags": [
+      "激进型投资",
+      "事件驱动"
+    ],
+    "bio": "丹尼尔·勒布创立 Third Point，以激进股东策略和致 CEO 的公开信闻名，擅长推动公司治理改革。",
+    "strategy": "寻找治理不善的优质资产，通过持股施压促使管理层变革。"
+  },
+  {
+    "id": "carl-icahn",
+    "name": "卡尔·伊坎",
+    "nameEn": "Carl Icahn",
+    "firm": "伊坎企业",
+    "firmQuery": "ICAHN ENTERPRISES LP",
+    "cik": "921669",
+    "tags": [
+      "激进型投资"
+    ],
+    "bio": "卡尔·伊坎是美国最著名的激进投资者之一，以收购阻碍并推动公司重组、分拆或出售著称。",
+    "strategy": "大比例持股施压，推动被投企业进行资本运作与治理改善。"
+  },
+  {
+    "id": "cliff-asness",
+    "name": "克里福德·阿斯尼斯",
+    "nameEn": "Cliff Asness",
+    "firm": "AQR资本",
+    "firmQuery": "AQR CAPITAL MANAGEMENT LLC",
+    "cik": "1167557",
+    "tags": [
+      "量化投资"
+    ],
+    "bio": "克里福德·阿斯尼斯联合创立 AQR Capital Management，是价值与动量因子投资的坚定倡导者。",
+    "strategy": "系统化多因子投资，结合价值、动量、质量等因子构建分散化组合。"
+  },
+  {
+    "id": "joel-greenblatt",
+    "name": "乔尔·格林布拉特",
+    "nameEn": "Joel Greenblatt",
+    "firm": "哥谭资产",
+    "firmQuery": "GOTHAM ASSET MANAGEMENT LLC",
+    "cik": "1510387",
+    "tags": [
+      "价值型投资",
+      "量化投资"
+    ],
+    "bio": "乔尔·格林布拉特是《股市稳赚》作者，Magic Formula 选股法发明者，Gotham Asset Management 联合创始人。",
+    "strategy": "用「神奇公式」按盈利收益率与资本回报率排序，机械地买入高排名股票。"
+  },
+  {
+    "id": "david-einhorn",
+    "name": "大卫·爱因霍恩",
+    "nameEn": "David Einhorn",
+    "firm": "绿光资本",
+    "firmQuery": "GREENLIGHT CAPITAL INC",
+    "cik": "1489933",
+    "tags": [
+      "价值型投资",
+      "逆势投资"
+    ],
+    "bio": "大卫·爱因霍恩创立 Greenlight Capital，以做空雷曼兄弟和对通用汽车的公开质疑闻名。",
+    "strategy": "深度基本面研究，结合价值做多与财务报表疑点做空。"
+  },
+  {
+    "id": "lee-ainslie",
+    "name": "李·安斯利",
+    "nameEn": "Lee Ainslie",
+    "firm": "马里克资本",
+    "firmQuery": "MAVERICK CAPITAL LTD",
+    "cik": "934639",
+    "tags": [
+      "成长型投资",
+      "高质量投资"
+    ],
+    "bio": "李·安斯利师从巴菲特与朱利安·罗伯逊，创立 Maverick Capital，专注高质量成长股。",
+    "strategy": "自下而上研究，寻找拥有长期竞争优势与优秀管理层的成长型企业。"
+  },
+  {
+    "id": "seth-klarman",
+    "name": "塞思·卡拉曼",
+    "nameEn": "Seth Klarman",
+    "firm": "鲍波斯特集团",
+    "firmQuery": "BAUPOST GROUP LLC",
+    "cik": "1061768",
+    "valueScale": 1000,
+    "tags": [
+      "价值型投资",
+      "高集中度投资"
+    ],
+    "bio": "塞思·卡拉曼是《安全边际》作者，Baupost Group 掌门人，以极度重视资本保值和现金管理著称。",
+    "strategy": "严格的安全边际标准，耐心等待极端错价机会，愿意长期持有现金。"
+  },
+  {
+    "id": "bill-gates",
+    "name": "比尔·盖茨",
+    "nameEn": "Bill Gates",
+    "firm": "比尔及梅琳达·盖茨基金会",
+    "firmQuery": "BILL & MELINDA GATES FOUNDATION",
+    "cik": "1166559",
+    "tags": [
+      "高质量投资",
+      "股息收益"
+    ],
+    "bio": "比尔·盖茨基金会信托披露的股票组合，由专业投资团队管理，长期偏向高质量、稳定现金流的公司。",
+    "strategy": "以基金会资产保值增值为目标，长期持有高质量蓝筹并分散配置。"
+  },
+  {
+    "id": "chase-coleman",
+    "name": "蔡斯·科尔曼",
+    "nameEn": "Chase Coleman",
+    "firm": "老虎环球基金",
+    "firmQuery": "TIGER GLOBAL MANAGEMENT LLC",
+    "cik": "1167483",
+    "tags": [
+      "成长型投资",
+      "高质量投资"
+    ],
+    "bio": "蔡斯·科尔曼创立 Tiger Global，师从朱利安·罗伯逊，以重仓互联网与科技成长股著称。",
+    "strategy": "寻找网络效应与规模效应显著的成长公司，长期高集中度持有。"
+  },
+  {
+    "id": "mason-hawkins",
+    "name": "梅森·霍金斯",
+    "nameEn": "Mason Hawkins",
+    "firm": "东南资产管理",
+    "firmQuery": "SOUTHEASTERN ASSET MANAGEMENT INC",
+    "cik": "807985",
+    "tags": [
+      "价值型投资",
+      "高集中度投资"
+    ],
+    "bio": "梅森·霍金斯创立 Southeastern Asset Management，是长期价值投资的代表人物之一。",
+    "strategy": "以远低于内在价值的价格买入优质公司，集中持有并长期等待价值回归。"
+  },
+  {
+    "id": "li-lu",
+    "name": "李录",
+    "nameEn": "Li Lu",
+    "firm": "喜马拉雅资本",
+    "firmQuery": "HIMALAYA CAPITAL MANAGEMENT LLC",
+    "cik": "1709323",
+    "tags": [
+      "价值型投资",
+      "高质量投资",
+      "高集中度投资"
+    ],
+    "bio": "李录创立 Himalaya Capital，是查理·芒格的长期合伙人，价值投资在中国的重要实践者。",
+    "strategy": "深入研究少数优质公司，在价格显著低于内在价值时重仓买入并长期持有。"
+  }
+]

@@ -1,0 +1,8790 @@
+{
+  "generatedAt": "2026-12-03T07:51:17+00:00",
+  "stocks": [
+    {
+      "ticker": "GOOGL",
+      "name": "谷歌A",
+      "sector": "通信服务",
+      "holders": 12,
+      "totalValue": 46315374264,
+      "weightSum": 47.24,
+      "gurus": [
+        {
+          "id": "li-lu",
+          "name": "李录",
+          "weight": 23.14
+        },
+        {
+          "id": "warren-buffett",
+          "name": "沃伦·巴菲特",
+          "weight": 8.91
+        },
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 5.71
+        },
+        {
+          "id": "daniel-loeb",
+          "name": "丹尼尔·勒布",
+          "weight": 2.7
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 1.79
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 1.77
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 1.05
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.85
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.7
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.5
+        },
+        {
+          "id": "bill-ackman",
+          "name": "比尔·阿克曼",
+          "weight": 0.07
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.05
+        }
+      ],
+      "avgWeight": 3.94
+    },
+    {
+      "ticker": "META",
+      "name": "Meta",
+      "sector": "通信服务",
+      "holders": 10,
+      "totalValue": 35218164913,
+      "weightSum": 47.77,
+      "gurus": [
+        {
+          "id": "bill-ackman",
+          "name": "比尔·阿克曼",
+          "weight": 11.1
+        },
+        {
+          "id": "daniel-loeb",
+          "name": "丹尼尔·勒布",
+          "weight": 10.35
+        },
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 8.08
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 5.95
+        },
+        {
+          "id": "david-tepper",
+          "name": "大卫·泰珀",
+          "weight": 5.04
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 3.56
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 1.27
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 1.26
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.86
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.3
+        }
+      ],
+      "avgWeight": 4.78
+    },
+    {
+      "ticker": "AMZN",
+      "name": "亚马逊",
+      "sector": "可选消费",
+      "holders": 10,
+      "totalValue": 23971502129,
+      "weightSum": 74.55,
+      "gurus": [
+        {
+          "id": "seth-klarman",
+          "name": "塞思·卡拉曼",
+          "weight": 18.49
+        },
+        {
+          "id": "bill-ackman",
+          "name": "比尔·阿克曼",
+          "weight": 17.39
+        },
+        {
+          "id": "david-tepper",
+          "name": "大卫·泰珀",
+          "weight": 14.75
+        },
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 11.46
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 4.79
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 2.32
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 1.93
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 1.42
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 1.3
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.7
+        }
+      ],
+      "avgWeight": 7.46
+    },
+    {
+      "ticker": "GOOG",
+      "name": "谷歌C",
+      "sector": "通信服务",
+      "holders": 10,
+      "totalValue": 21374738959,
+      "weightSum": 45.47,
+      "gurus": [
+        {
+          "id": "li-lu",
+          "name": "李录",
+          "weight": 22.09
+        },
+        {
+          "id": "seth-klarman",
+          "name": "塞思·卡拉曼",
+          "weight": 6.41
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 5.24
+        },
+        {
+          "id": "david-tepper",
+          "name": "大卫·泰珀",
+          "weight": 4.51
+        },
+        {
+          "id": "warren-buffett",
+          "name": "沃伦·巴菲特",
+          "weight": 3.05
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 1.19
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 1.13
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.9
+        },
+        {
+          "id": "bill-ackman",
+          "name": "比尔·阿克曼",
+          "weight": 0.65
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.3
+        }
+      ],
+      "avgWeight": 4.55
+    },
+    {
+      "ticker": "UNH",
+      "name": "联合健康",
+      "sector": "医疗健康",
+      "holders": 10,
+      "totalValue": 10390012515,
+      "weightSum": 27.19,
+      "gurus": [
+        {
+          "id": "bill-ackman",
+          "name": "比尔·阿克曼",
+          "weight": 15.71
+        },
+        {
+          "id": "david-tepper",
+          "name": "大卫·泰珀",
+          "weight": 6.63
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 2.07
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.72
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.64
+        },
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 0.59
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.36
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.27
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.19
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 2.72
+    },
+    {
+      "ticker": "NVDA",
+      "name": "英伟达",
+      "sector": "科技",
+      "holders": 9,
+      "totalValue": 41821709741,
+      "weightSum": 49.58,
+      "gurus": [
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 13.59
+        },
+        {
+          "id": "daniel-loeb",
+          "name": "丹尼尔·勒布",
+          "weight": 7.46
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 6.65
+        },
+        {
+          "id": "david-tepper",
+          "name": "大卫·泰珀",
+          "weight": 6.04
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 4.74
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 3.3
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 3.3
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 2.88
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 1.62
+        }
+      ],
+      "avgWeight": 5.51
+    },
+    {
+      "ticker": "MSFT",
+      "name": "微软",
+      "sector": "科技",
+      "holders": 9,
+      "totalValue": 32178702720,
+      "weightSum": 41.33,
+      "gurus": [
+        {
+          "id": "bill-ackman",
+          "name": "比尔·阿克曼",
+          "weight": 15.26
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 6.28
+        },
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 5.76
+        },
+        {
+          "id": "daniel-loeb",
+          "name": "丹尼尔·勒布",
+          "weight": 5.03
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 3.02
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 2.64
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 2.2
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.61
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.53
+        }
+      ],
+      "avgWeight": 4.59
+    },
+    {
+      "ticker": "MU",
+      "name": "美光科技",
+      "sector": "科技",
+      "holders": 8,
+      "totalValue": 41523452373,
+      "weightSum": 30.45,
+      "gurus": [
+        {
+          "id": "david-tepper",
+          "name": "大卫·泰珀",
+          "weight": 17.61
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 4.45
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 3.51
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 1.91
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 1.36
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 1.1
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.49
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 3.81
+    },
+    {
+      "ticker": "BAC",
+      "name": "美国银行",
+      "sector": "金融",
+      "holders": 8,
+      "totalValue": 27872880431,
+      "weightSum": 12.45,
+      "gurus": [
+        {
+          "id": "warren-buffett",
+          "name": "沃伦·巴菲特",
+          "weight": 8.16
+        },
+        {
+          "id": "daniel-loeb",
+          "name": "丹尼尔·勒布",
+          "weight": 2.37
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.76
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.5
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.29
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.18
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.16
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.03
+        }
+      ],
+      "avgWeight": 1.56
+    },
+    {
+      "ticker": "AMD",
+      "name": "超威半导体",
+      "sector": "科技",
+      "holders": 8,
+      "totalValue": 26622038720,
+      "weightSum": 14.419999999999998,
+      "gurus": [
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 4.04
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 3.04
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 2.61
+        },
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 2.05
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 1.61
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.53
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.28
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.26
+        }
+      ],
+      "avgWeight": 1.8
+    },
+    {
+      "ticker": "LRCX",
+      "name": "泛林集团",
+      "sector": "科技",
+      "holders": 8,
+      "totalValue": 5317363469,
+      "weightSum": 9.7,
+      "gurus": [
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 3.57
+        },
+        {
+          "id": "david-tepper",
+          "name": "大卫·泰珀",
+          "weight": 2.72
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 1.87
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.6
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.34
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.33
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.25
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 1.21
+    },
+    {
+      "ticker": "DHR",
+      "name": "丹纳赫",
+      "sector": "医疗健康",
+      "holders": 8,
+      "totalValue": 2210823649,
+      "weightSum": 7.49,
+      "gurus": [
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 3.86
+        },
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 1.39
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 1.01
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.31
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.29
+        },
+        {
+          "id": "bill-gates",
+          "name": "比尔·盖茨",
+          "weight": 0.28
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.25
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.1
+        }
+      ],
+      "avgWeight": 0.94
+    },
+    {
+      "ticker": "AAPL",
+      "name": "苹果",
+      "sector": "科技",
+      "holders": 7,
+      "totalValue": 105452448018,
+      "weightSum": 36.15,
+      "gurus": [
+        {
+          "id": "warren-buffett",
+          "name": "沃伦·巴菲特",
+          "weight": 24.95
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 3.25
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 3.09
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 2.81
+        },
+        {
+          "id": "li-lu",
+          "name": "李录",
+          "weight": 0.97
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.62
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.46
+        }
+      ],
+      "avgWeight": 5.16
+    },
+    {
+      "ticker": "AXP",
+      "name": "美国运通",
+      "sector": "金融",
+      "holders": 7,
+      "totalValue": 47978617695,
+      "weightSum": 16.720000000000002,
+      "gurus": [
+        {
+          "id": "warren-buffett",
+          "name": "沃伦·巴菲特",
+          "weight": 15.16
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.46
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.36
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.32
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.3
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.09
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.03
+        }
+      ],
+      "avgWeight": 2.39
+    },
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk",
+      "sector": "其他",
+      "holders": 7,
+      "totalValue": 21173337229,
+      "weightSum": 5.53,
+      "gurus": [
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 2.59
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 1.04
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.62
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.56
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.39
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.3
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.03
+        }
+      ],
+      "avgWeight": 0.79
+    },
+    {
+      "ticker": "GLD",
+      "name": "黄金 ETF",
+      "sector": "ETF",
+      "holders": 7,
+      "totalValue": 14842879734,
+      "weightSum": 7.29,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 2.37
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 1.57
+        },
+        {
+          "id": "david-einhorn",
+          "name": "大卫·爱因霍恩",
+          "weight": 0.99
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.94
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.55
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.48
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.39
+        }
+      ],
+      "avgWeight": 1.04
+    },
+    {
+      "ticker": "AVGO",
+      "name": "博通",
+      "sector": "科技",
+      "holders": 7,
+      "totalValue": 11268808690,
+      "weightSum": 8.86,
+      "gurus": [
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 3.05
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 2.48
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 1.18
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.94
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.79
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.41
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 1.27
+    },
+    {
+      "ticker": "TSM",
+      "name": "台积电",
+      "sector": "科技",
+      "holders": 7,
+      "totalValue": 11074355762,
+      "weightSum": 26.029999999999998,
+      "gurus": [
+        {
+          "id": "david-tepper",
+          "name": "大卫·泰珀",
+          "weight": 9.5
+        },
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 7.09
+        },
+        {
+          "id": "daniel-loeb",
+          "name": "丹尼尔·勒布",
+          "weight": 3.98
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 3.61
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 1.05
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.61
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.19
+        }
+      ],
+      "avgWeight": 3.72
+    },
+    {
+      "ticker": "STX",
+      "name": "Seagate Technolo",
+      "sector": "其他",
+      "holders": 7,
+      "totalValue": 7911706464,
+      "weightSum": 5.64,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 1.09
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.98
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.92
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.87
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.7
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.59
+        },
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 0.49
+        }
+      ],
+      "avgWeight": 0.81
+    },
+    {
+      "ticker": "DELL",
+      "name": "Dell Technologie",
+      "sector": "其他",
+      "holders": 7,
+      "totalValue": 6796404035,
+      "weightSum": 2.9499999999999997,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.79
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.73
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.52
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.39
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.28
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.21
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.03
+        }
+      ],
+      "avgWeight": 0.42
+    },
+    {
+      "ticker": "WDC",
+      "name": "Western Digital",
+      "sector": "其他",
+      "holders": 7,
+      "totalValue": 5837668105,
+      "weightSum": 2.7699999999999996,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.57
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.55
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.52
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.49
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.36
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.26
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.4
+    },
+    {
+      "ticker": "VRSN",
+      "name": "威瑞信",
+      "sector": "科技",
+      "holders": 7,
+      "totalValue": 5117198866,
+      "weightSum": 4.1,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 1.52
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.77
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.56
+        },
+        {
+          "id": "warren-buffett",
+          "name": "沃伦·巴菲特",
+          "weight": 0.55
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.32
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.3
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.08
+        }
+      ],
+      "avgWeight": 0.59
+    },
+    {
+      "ticker": "CMG",
+      "name": "Chipotle",
+      "sector": "可选消费",
+      "holders": 7,
+      "totalValue": 2494351370,
+      "weightSum": 5.24,
+      "gurus": [
+        {
+          "id": "seth-klarman",
+          "name": "塞思·卡拉曼",
+          "weight": 3.56
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.58
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.44
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.27
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.23
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.15
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.75
+    },
+    {
+      "ticker": "KO",
+      "name": "可口可乐",
+      "sector": "必需消费",
+      "holders": 6,
+      "totalValue": 35629150458,
+      "weightSum": 12.329999999999998,
+      "gurus": [
+        {
+          "id": "warren-buffett",
+          "name": "沃伦·巴菲特",
+          "weight": 11.32
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.43
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.27
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.18
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.11
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 2.05
+    },
+    {
+      "ticker": "OCCID",
+      "name": "Occidental Pete",
+      "sector": "其他",
+      "holders": 6,
+      "totalValue": 17053184889,
+      "weightSum": 6.5600000000000005,
+      "gurus": [
+        {
+          "id": "warren-buffett",
+          "name": "沃伦·巴菲特",
+          "weight": 4.82
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.65
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.46
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.36
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.18
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.09
+        }
+      ],
+      "avgWeight": 1.09
+    },
+    {
+      "ticker": "INTC",
+      "name": "英特尔",
+      "sector": "科技",
+      "holders": 6,
+      "totalValue": 11931907270,
+      "weightSum": 13.340000000000002,
+      "gurus": [
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 4.9
+        },
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 3.3
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 1.81
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 1.47
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.93
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.93
+        }
+      ],
+      "avgWeight": 2.22
+    },
+    {
+      "ticker": "BRK.B",
+      "name": "伯克希尔·哈撒韦",
+      "sector": "金融",
+      "holders": 6,
+      "totalValue": 11242585218,
+      "weightSum": 36.6,
+      "gurus": [
+        {
+          "id": "bill-gates",
+          "name": "比尔·盖茨",
+          "weight": 20.74
+        },
+        {
+          "id": "li-lu",
+          "name": "李录",
+          "weight": 14.59
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.67
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.4
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.19
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 6.1
+    },
+    {
+      "ticker": "CAT",
+      "name": "卡特彼勒",
+      "sector": "工业",
+      "holders": 6,
+      "totalValue": 9659783524,
+      "weightSum": 18.59,
+      "gurus": [
+        {
+          "id": "bill-gates",
+          "name": "比尔·盖茨",
+          "weight": 17.23
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.46
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.43
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.27
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.18
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 3.1
+    },
+    {
+      "ticker": "UNITE",
+      "name": "United Airls Hld",
+      "sector": "其他",
+      "holders": 6,
+      "totalValue": 6952267258,
+      "weightSum": 2.82,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.75
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.69
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.56
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.52
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.29
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.47
+    },
+    {
+      "ticker": "GE",
+      "name": "GE航空航天",
+      "sector": "工业",
+      "holders": 6,
+      "totalValue": 6918232534,
+      "weightSum": 3.59,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 1.5
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.8
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.44
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.42
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.23
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.2
+        }
+      ],
+      "avgWeight": 0.6
+    },
+    {
+      "ticker": "SPCX",
+      "name": "Space Exploratio",
+      "sector": "其他",
+      "holders": 6,
+      "totalValue": 6822817249,
+      "weightSum": 14.22,
+      "gurus": [
+        {
+          "id": "david-tepper",
+          "name": "大卫·泰珀",
+          "weight": 7.36
+        },
+        {
+          "id": "daniel-loeb",
+          "name": "丹尼尔·勒布",
+          "weight": 3.22
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 1.35
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 1.34
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.67
+        },
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 0.28
+        }
+      ],
+      "avgWeight": 2.37
+    },
+    {
+      "ticker": "INTU",
+      "name": "财捷",
+      "sector": "科技",
+      "holders": 6,
+      "totalValue": 4138158475,
+      "weightSum": 2.48,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.88
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.6
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.39
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.31
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.28
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.41
+    },
+    {
+      "ticker": "C",
+      "name": "花旗集团",
+      "sector": "金融",
+      "holders": 6,
+      "totalValue": 3992607923,
+      "weightSum": 1.9399999999999997,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.59
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.44
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.37
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.31
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.2
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.03
+        }
+      ],
+      "avgWeight": 0.32
+    },
+    {
+      "ticker": "ABNB",
+      "name": "爱彼迎",
+      "sector": "可选消费",
+      "holders": 6,
+      "totalValue": 3336098046,
+      "weightSum": 2.52,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.93
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.83
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.48
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.14
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.13
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.42
+    },
+    {
+      "ticker": "COF",
+      "name": "第一资本金融",
+      "sector": "金融",
+      "holders": 6,
+      "totalValue": 3220808714,
+      "weightSum": 6.65,
+      "gurus": [
+        {
+          "id": "daniel-loeb",
+          "name": "丹尼尔·勒布",
+          "weight": 4.67
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.82
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.54
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.46
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.09
+        },
+        {
+          "id": "warren-buffett",
+          "name": "沃伦·巴菲特",
+          "weight": 0.07
+        }
+      ],
+      "avgWeight": 1.11
+    },
+    {
+      "ticker": "V",
+      "name": "维萨",
+      "sector": "金融",
+      "holders": 6,
+      "totalValue": 3147775821,
+      "weightSum": 7.85,
+      "gurus": [
+        {
+          "id": "seth-klarman",
+          "name": "塞思·卡拉曼",
+          "weight": 4.99
+        },
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 1.42
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.69
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.35
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.22
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.18
+        }
+      ],
+      "avgWeight": 1.31
+    },
+    {
+      "ticker": "FIX",
+      "name": "Comfort Sys Usa",
+      "sector": "其他",
+      "holders": 6,
+      "totalValue": 3035998261,
+      "weightSum": 2.3699999999999997,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.9
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.6
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.27
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.27
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.26
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.07
+        }
+      ],
+      "avgWeight": 0.39
+    },
+    {
+      "ticker": "NOW",
+      "name": "ServiceNow",
+      "sector": "科技",
+      "holders": 6,
+      "totalValue": 3006807564,
+      "weightSum": 1.9,
+      "gurus": [
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 0.58
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.53
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.33
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.29
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.16
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.32
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco Sys",
+      "sector": "其他",
+      "holders": 6,
+      "totalValue": 2592382627,
+      "weightSum": 1.7400000000000002,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.4
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.38
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.27
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.25
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.23
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.21
+        }
+      ],
+      "avgWeight": 0.29
+    },
+    {
+      "ticker": "SAM",
+      "name": "Boston Beer",
+      "sector": "其他",
+      "holders": 6,
+      "totalValue": 2166717594,
+      "weightSum": 2.3,
+      "gurus": [
+        {
+          "id": "mason-hawkins",
+          "name": "梅森·霍金斯",
+          "weight": 1.13
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.53
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.21
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.19
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.13
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.11
+        }
+      ],
+      "avgWeight": 0.38
+    },
+    {
+      "ticker": "FDX",
+      "name": "联邦快递",
+      "sector": "工业",
+      "holders": 6,
+      "totalValue": 2088711909,
+      "weightSum": 6.140000000000001,
+      "gurus": [
+        {
+          "id": "mason-hawkins",
+          "name": "梅森·霍金斯",
+          "weight": 3.04
+        },
+        {
+          "id": "bill-gates",
+          "name": "比尔·盖茨",
+          "weight": 2.27
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.27
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.25
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.23
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.08
+        }
+      ],
+      "avgWeight": 1.02
+    },
+    {
+      "ticker": "VLO",
+      "name": "瓦莱罗能源",
+      "sector": "能源",
+      "holders": 6,
+      "totalValue": 1950150524,
+      "weightSum": 1.27,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.42
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.32
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.2
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.2
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.11
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.21
+    },
+    {
+      "ticker": "PCG",
+      "name": "Pg&E",
+      "sector": "其他",
+      "holders": 6,
+      "totalValue": 1882176882,
+      "weightSum": 5.49,
+      "gurus": [
+        {
+          "id": "david-einhorn",
+          "name": "大卫·爱因霍恩",
+          "weight": 3.45
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.68
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.54
+        },
+        {
+          "id": "david-tepper",
+          "name": "大卫·泰珀",
+          "weight": 0.41
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.33
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.08
+        }
+      ],
+      "avgWeight": 0.92
+    },
+    {
+      "ticker": "MDT",
+      "name": "Medtronic Plc",
+      "sector": "其他",
+      "holders": 6,
+      "totalValue": 1588167191,
+      "weightSum": 1.29,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.43
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.31
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.24
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.23
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.07
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.21
+    },
+    {
+      "ticker": "INVES",
+      "name": "Invesco Actively",
+      "sector": "其他",
+      "holders": 5,
+      "totalValue": 67861889467,
+      "weightSum": 46.019999999999996,
+      "gurus": [
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 32.72
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 6.8
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 4.63
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 1.51
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.36
+        }
+      ],
+      "avgWeight": 9.2
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "sector": "其他",
+      "holders": 5,
+      "totalValue": 21212157804,
+      "weightSum": 4.41,
+      "gurus": [
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 2.57
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.64
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.53
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.42
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.25
+        }
+      ],
+      "avgWeight": 0.88
+    },
+    {
+      "ticker": "CVX",
+      "name": "雪佛龙",
+      "sector": "能源",
+      "holders": 5,
+      "totalValue": 20578750893,
+      "weightSum": 7.43,
+      "gurus": [
+        {
+          "id": "warren-buffett",
+          "name": "沃伦·巴菲特",
+          "weight": 5.66
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.91
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.63
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.21
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 1.49
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir",
+      "sector": "科技",
+      "holders": 5,
+      "totalValue": 8144548042,
+      "weightSum": 2.81,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.9
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.89
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.38
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.33
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.31
+        }
+      ],
+      "avgWeight": 0.56
+    },
+    {
+      "ticker": "GS",
+      "name": "高盛",
+      "sector": "金融",
+      "holders": 5,
+      "totalValue": 7731304623,
+      "weightSum": 2.07,
+      "gurus": [
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.85
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.55
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.45
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.19
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.03
+        }
+      ],
+      "avgWeight": 0.41
+    },
+    {
+      "ticker": "COST",
+      "name": "好市多",
+      "sector": "必需消费",
+      "holders": 5,
+      "totalValue": 6855205780,
+      "weightSum": 1.92,
+      "gurus": [
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.73
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.54
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.48
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.13
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.04
+        }
+      ],
+      "avgWeight": 0.38
+    },
+    {
+      "ticker": "ORCL",
+      "name": "甲骨文",
+      "sector": "科技",
+      "holders": 5,
+      "totalValue": 6719637686,
+      "weightSum": 4.75,
+      "gurus": [
+        {
+          "id": "david-tepper",
+          "name": "大卫·泰珀",
+          "weight": 2.28
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.87
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.68
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.63
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.29
+        }
+      ],
+      "avgWeight": 0.95
+    },
+    {
+      "ticker": "DAL",
+      "name": "达美航空",
+      "sector": "工业",
+      "holders": 5,
+      "totalValue": 6687950469,
+      "weightSum": 2.36,
+      "gurus": [
+        {
+          "id": "warren-buffett",
+          "name": "沃伦·巴菲特",
+          "weight": 1.77
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.29
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.21
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.08
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.47
+    },
+    {
+      "ticker": "ISHAR",
+      "name": "Ishares",
+      "sector": "其他",
+      "holders": 5,
+      "totalValue": 6025444492,
+      "weightSum": 19.099999999999998,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 10.03
+        },
+        {
+          "id": "david-tepper",
+          "name": "大卫·泰珀",
+          "weight": 5.09
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 1.76
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 1.15
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 1.07
+        }
+      ],
+      "avgWeight": 3.82
+    },
+    {
+      "ticker": "SNOW",
+      "name": "Snowflake",
+      "sector": "科技",
+      "holders": 5,
+      "totalValue": 5595308520,
+      "weightSum": 5.32,
+      "gurus": [
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 2.04
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 1.36
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.99
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.52
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.41
+        }
+      ],
+      "avgWeight": 1.06
+    },
+    {
+      "ticker": "ASML",
+      "name": "阿斯麦",
+      "sector": "科技",
+      "holders": 5,
+      "totalValue": 5135457611,
+      "weightSum": 3.48,
+      "gurus": [
+        {
+          "id": "david-tepper",
+          "name": "大卫·泰珀",
+          "weight": 1.56
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.9
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.59
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.41
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.7
+    },
+    {
+      "ticker": "SPDR",
+      "name": "Spdr Index Shs F",
+      "sector": "其他",
+      "holders": 5,
+      "totalValue": 4722320208,
+      "weightSum": 2.1399999999999997,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.55
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.55
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.42
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.41
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.21
+        }
+      ],
+      "avgWeight": 0.43
+    },
+    {
+      "ticker": "VANGU",
+      "name": "Vanguard Admiral",
+      "sector": "其他",
+      "holders": 5,
+      "totalValue": 3593276001,
+      "weightSum": 4.46,
+      "gurus": [
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 2.03
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 1.01
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.67
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.59
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.16
+        }
+      ],
+      "avgWeight": 0.89
+    },
+    {
+      "ticker": "BKNG",
+      "name": "Booking",
+      "sector": "可选消费",
+      "holders": 5,
+      "totalValue": 2993000800,
+      "weightSum": 1.6,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.56
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.4
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.4
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.22
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.32
+    },
+    {
+      "ticker": "HD",
+      "name": "家得宝",
+      "sector": "可选消费",
+      "holders": 5,
+      "totalValue": 2789759898,
+      "weightSum": 2.46,
+      "gurus": [
+        {
+          "id": "bill-gates",
+          "name": "比尔·盖茨",
+          "weight": 0.95
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.65
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.35
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.35
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.16
+        }
+      ],
+      "avgWeight": 0.49
+    },
+    {
+      "ticker": "ANET",
+      "name": "Arista网络",
+      "sector": "科技",
+      "holders": 5,
+      "totalValue": 2644777136,
+      "weightSum": 2.32,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 1.4
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.48
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.33
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.1
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.46
+    },
+    {
+      "ticker": "CENTE",
+      "name": "Centene  Del",
+      "sector": "其他",
+      "holders": 5,
+      "totalValue": 2470388007,
+      "weightSum": 5.050000000000001,
+      "gurus": [
+        {
+          "id": "david-einhorn",
+          "name": "大卫·爱因霍恩",
+          "weight": 2.89
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.9
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.61
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.43
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.22
+        }
+      ],
+      "avgWeight": 1.01
+    },
+    {
+      "ticker": "WFC",
+      "name": "富国银行",
+      "sector": "金融",
+      "holders": 5,
+      "totalValue": 2432963567,
+      "weightSum": 1.6400000000000001,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.57
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.46
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.45
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.14
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.33
+    },
+    {
+      "ticker": "HPE",
+      "name": "Hewlett Packard ",
+      "sector": "其他",
+      "holders": 5,
+      "totalValue": 2251996740,
+      "weightSum": 1.47,
+      "gurus": [
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.52
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.45
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.37
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.12
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.29
+    },
+    {
+      "ticker": "VRT",
+      "name": "Vertiv",
+      "sector": "工业",
+      "holders": 5,
+      "totalValue": 2049039462,
+      "weightSum": 0.9299999999999999,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.31
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.23
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.22
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.16
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.19
+    },
+    {
+      "ticker": "STZ",
+      "name": "Constellation Br",
+      "sector": "其他",
+      "holders": 5,
+      "totalValue": 1984556899,
+      "weightSum": 1.04,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.33
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.25
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.18
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.16
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.12
+        }
+      ],
+      "avgWeight": 0.21
+    },
+    {
+      "ticker": "NEWMO",
+      "name": "Newmont",
+      "sector": "其他",
+      "holders": 5,
+      "totalValue": 1977291217,
+      "weightSum": 2.23,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 1.3
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.47
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.36
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.08
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.45
+    },
+    {
+      "ticker": "DIS",
+      "name": "迪士尼",
+      "sector": "通信服务",
+      "holders": 5,
+      "totalValue": 1906465995,
+      "weightSum": 0.99,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.53
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.23
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.14
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.08
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.2
+    },
+    {
+      "ticker": "SCHW",
+      "name": "嘉信理财",
+      "sector": "金融",
+      "holders": 5,
+      "totalValue": 1726242399,
+      "weightSum": 1.6700000000000002,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.91
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.44
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.24
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.07
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.33
+    },
+    {
+      "ticker": "APH",
+      "name": "Amphenol",
+      "sector": "其他",
+      "holders": 5,
+      "totalValue": 1704223558,
+      "weightSum": 1.11,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.57
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.31
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.13
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.09
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.22
+    },
+    {
+      "ticker": "REG",
+      "name": "Regency Ctrs",
+      "sector": "其他",
+      "holders": 5,
+      "totalValue": 1617152392,
+      "weightSum": 2.04,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.58
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.49
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.44
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.33
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.2
+        }
+      ],
+      "avgWeight": 0.41
+    },
+    {
+      "ticker": "XYZ",
+      "name": "Block",
+      "sector": "金融",
+      "holders": 5,
+      "totalValue": 1601188985,
+      "weightSum": 7.549999999999999,
+      "gurus": [
+        {
+          "id": "daniel-loeb",
+          "name": "丹尼尔·勒布",
+          "weight": 5.1
+        },
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 1.33
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.74
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.3
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.08
+        }
+      ],
+      "avgWeight": 1.51
+    },
+    {
+      "ticker": "TMO",
+      "name": "赛默飞世尔",
+      "sector": "医疗健康",
+      "holders": 5,
+      "totalValue": 1365689604,
+      "weightSum": 3.09,
+      "gurus": [
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 1.58
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.56
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.56
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.31
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.08
+        }
+      ],
+      "avgWeight": 0.62
+    },
+    {
+      "ticker": "ADI",
+      "name": "Analog Devices",
+      "sector": "其他",
+      "holders": 5,
+      "totalValue": 1163349630,
+      "weightSum": 1.2100000000000002,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.4
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.31
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.28
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.2
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.24
+    },
+    {
+      "ticker": "HWM",
+      "name": "Howmet Aerospace",
+      "sector": "其他",
+      "holders": 5,
+      "totalValue": 1046459768,
+      "weightSum": 1.3,
+      "gurus": [
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.64
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.22
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.19
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.15
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.1
+        }
+      ],
+      "avgWeight": 0.26
+    },
+    {
+      "ticker": "SNX",
+      "name": "Td Synnex",
+      "sector": "其他",
+      "holders": 5,
+      "totalValue": 825681471,
+      "weightSum": 3.0,
+      "gurus": [
+        {
+          "id": "david-einhorn",
+          "name": "大卫·爱因霍恩",
+          "weight": 2.27
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.25
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.23
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.22
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.03
+        }
+      ],
+      "avgWeight": 0.6
+    },
+    {
+      "ticker": "LLY",
+      "name": "礼来",
+      "sector": "医疗健康",
+      "holders": 4,
+      "totalValue": 7055423826,
+      "weightSum": 2.24,
+      "gurus": [
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.72
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.61
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.59
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.32
+        }
+      ],
+      "avgWeight": 0.56
+    },
+    {
+      "ticker": "JPM",
+      "name": "摩根大通",
+      "sector": "金融",
+      "holders": 4,
+      "totalValue": 5596043662,
+      "weightSum": 1.66,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.58
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.55
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.52
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.41
+    },
+    {
+      "ticker": "WCN",
+      "name": "Waste Connection",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 5554649937,
+      "weightSum": 16.029999999999998,
+      "gurus": [
+        {
+          "id": "bill-gates",
+          "name": "比尔·盖茨",
+          "weight": 15.04
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.43
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.34
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.22
+        }
+      ],
+      "avgWeight": 4.01
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technolo",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 5049426692,
+      "weightSum": 1.24,
+      "gurus": [
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.64
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.35
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.23
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.31
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "sector": "科技",
+      "holders": 4,
+      "totalValue": 4676867260,
+      "weightSum": 1.46,
+      "gurus": [
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.58
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.42
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.26
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.2
+        }
+      ],
+      "avgWeight": 0.36
+    },
+    {
+      "ticker": "NFLX",
+      "name": "奈飞",
+      "sector": "通信服务",
+      "holders": 4,
+      "totalValue": 4437982732,
+      "weightSum": 1.09,
+      "gurus": [
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.56
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.29
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.23
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.27
+    },
+    {
+      "ticker": "GENER",
+      "name": "Generac Hldgs",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 4091468026,
+      "weightSum": 2.2800000000000002,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 1.35
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.76
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.13
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.04
+        }
+      ],
+      "avgWeight": 0.57
+    },
+    {
+      "ticker": "MA",
+      "name": "万事达",
+      "sector": "金融",
+      "holders": 4,
+      "totalValue": 3895700012,
+      "weightSum": 1.8499999999999999,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.97
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.37
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.28
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.23
+        }
+      ],
+      "avgWeight": 0.46
+    },
+    {
+      "ticker": "LUMN",
+      "name": "Lumen Technologi",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 3447673062,
+      "weightSum": 1.22,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.44
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.41
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.21
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.16
+        }
+      ],
+      "avgWeight": 0.3
+    },
+    {
+      "ticker": "ADBE",
+      "name": "奥多比",
+      "sector": "科技",
+      "holders": 4,
+      "totalValue": 3252084223,
+      "weightSum": 1.15,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.44
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.41
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.28
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.29
+    },
+    {
+      "ticker": "PG",
+      "name": "宝洁",
+      "sector": "必需消费",
+      "holders": 4,
+      "totalValue": 3109904291,
+      "weightSum": 1.6300000000000001,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 1.02
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.34
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.24
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.03
+        }
+      ],
+      "avgWeight": 0.41
+    },
+    {
+      "ticker": "MRK",
+      "name": "默沙东",
+      "sector": "医疗健康",
+      "holders": 4,
+      "totalValue": 3076114120,
+      "weightSum": 1.6199999999999999,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.64
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.55
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.24
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.19
+        }
+      ],
+      "avgWeight": 0.4
+    },
+    {
+      "ticker": "TXN",
+      "name": "德州仪器",
+      "sector": "科技",
+      "holders": 4,
+      "totalValue": 2779292523,
+      "weightSum": 2.0900000000000003,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.77
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.66
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.54
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.12
+        }
+      ],
+      "avgWeight": 0.52
+    },
+    {
+      "ticker": "WMT",
+      "name": "沃尔玛",
+      "sector": "必需消费",
+      "holders": 4,
+      "totalValue": 2581758032,
+      "weightSum": 3.3,
+      "gurus": [
+        {
+          "id": "bill-gates",
+          "name": "比尔·盖茨",
+          "weight": 2.92
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.22
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.15
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.82
+    },
+    {
+      "ticker": "CRM",
+      "name": "赛富时",
+      "sector": "科技",
+      "holders": 4,
+      "totalValue": 2542897690,
+      "weightSum": 1.1500000000000001,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.67
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.27
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.2
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.29
+    },
+    {
+      "ticker": "PFE",
+      "name": "Pfizer",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 2369039407,
+      "weightSum": 1.07,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.63
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.31
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.11
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.27
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 2311336922,
+      "weightSum": 1.62,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 1.01
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.4
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.19
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.41
+    },
+    {
+      "ticker": "TGT",
+      "name": "Target",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 2002119969,
+      "weightSum": 0.97,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.32
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.25
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.24
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.16
+        }
+      ],
+      "avgWeight": 0.24
+    },
+    {
+      "ticker": "T",
+      "name": "At&T",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 2001327720,
+      "weightSum": 1.45,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.85
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.3
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.19
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.11
+        }
+      ],
+      "avgWeight": 0.36
+    },
+    {
+      "ticker": "APP",
+      "name": "Applovin",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 1999021667,
+      "weightSum": 1.96,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 1.06
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.37
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.33
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.2
+        }
+      ],
+      "avgWeight": 0.49
+    },
+    {
+      "ticker": "DDOG",
+      "name": "Datadog",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 1939471104,
+      "weightSum": 0.75,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.33
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.24
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.17
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.19
+    },
+    {
+      "ticker": "TTWO",
+      "name": "Take-Two Interac",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 1923462931,
+      "weightSum": 2.07,
+      "gurus": [
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 1.4
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.3
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.25
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.12
+        }
+      ],
+      "avgWeight": 0.52
+    },
+    {
+      "ticker": "SE",
+      "name": "Sea",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 1856621124,
+      "weightSum": 4.800000000000001,
+      "gurus": [
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 3.43
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.94
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.36
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.07
+        }
+      ],
+      "avgWeight": 1.2
+    },
+    {
+      "ticker": "TMUS",
+      "name": "T-Mobile Us",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 1804738602,
+      "weightSum": 0.99,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.4
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.28
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.2
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.11
+        }
+      ],
+      "avgWeight": 0.25
+    },
+    {
+      "ticker": "CLS",
+      "name": "Celestica",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 1703789493,
+      "weightSum": 1.8599999999999999,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 1.3
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.43
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.12
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.46
+    },
+    {
+      "ticker": "MCD",
+      "name": "麦当劳",
+      "sector": "可选消费",
+      "holders": 4,
+      "totalValue": 1639670359,
+      "weightSum": 1.1300000000000001,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.51
+        },
+        {
+          "id": "bill-gates",
+          "name": "比尔·盖茨",
+          "weight": 0.26
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.19
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.17
+        }
+      ],
+      "avgWeight": 0.28
+    },
+    {
+      "ticker": "NKE",
+      "name": "耐克",
+      "sector": "可选消费",
+      "holders": 4,
+      "totalValue": 1602923905,
+      "weightSum": 1.26,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.86
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.25
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.14
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.32
+    },
+    {
+      "ticker": "ROST",
+      "name": "Ross Stores",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 1588110814,
+      "weightSum": 0.8200000000000001,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.31
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.21
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.2
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.1
+        }
+      ],
+      "avgWeight": 0.21
+    },
+    {
+      "ticker": "MS",
+      "name": "摩根士丹利",
+      "sector": "金融",
+      "holders": 4,
+      "totalValue": 1554652406,
+      "weightSum": 0.9199999999999999,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.43
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.32
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.15
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.23
+    },
+    {
+      "ticker": "TJX",
+      "name": "Tjx Cos  New",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 1544823072,
+      "weightSum": 0.9,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.53
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.26
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.1
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.23
+    },
+    {
+      "ticker": "RDDT",
+      "name": "Reddit",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 1474131500,
+      "weightSum": 2.5999999999999996,
+      "gurus": [
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 1.6
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.47
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.41
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.12
+        }
+      ],
+      "avgWeight": 0.65
+    },
+    {
+      "ticker": "TDC",
+      "name": "Teradata  Del",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 1422719825,
+      "weightSum": 1.11,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.45
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.32
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.26
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.08
+        }
+      ],
+      "avgWeight": 0.28
+    },
+    {
+      "ticker": "SHEL",
+      "name": "Shell Plc",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 1361618624,
+      "weightSum": 2.01,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 1.05
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.5
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.37
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.09
+        }
+      ],
+      "avgWeight": 0.5
+    },
+    {
+      "ticker": "ELV",
+      "name": "Elevance Health ",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 1329599675,
+      "weightSum": 10.44,
+      "gurus": [
+        {
+          "id": "seth-klarman",
+          "name": "塞思·卡拉曼",
+          "weight": 9.83
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.33
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.27
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 2.61
+    },
+    {
+      "ticker": "VST",
+      "name": "Vistra",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 1229021434,
+      "weightSum": 4.12,
+      "gurus": [
+        {
+          "id": "david-tepper",
+          "name": "大卫·泰珀",
+          "weight": 3.87
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.12
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.12
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 1.03
+    },
+    {
+      "ticker": "MCK",
+      "name": "Mckesson",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 1228297082,
+      "weightSum": 1.18,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.47
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.36
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.33
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.29
+    },
+    {
+      "ticker": "INCY",
+      "name": "Incyte",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 1197382479,
+      "weightSum": 1.6099999999999999,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.88
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.32
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.28
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.13
+        }
+      ],
+      "avgWeight": 0.4
+    },
+    {
+      "ticker": "DG",
+      "name": "Dollar Gen",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 1159440695,
+      "weightSum": 1.1300000000000001,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.46
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.35
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.3
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.28
+    },
+    {
+      "ticker": "ON",
+      "name": "On Hldg Ag",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 1126245430,
+      "weightSum": 0.91,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.51
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.25
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.1
+        },
+        {
+          "id": "bill-gates",
+          "name": "比尔·盖茨",
+          "weight": 0.05
+        }
+      ],
+      "avgWeight": 0.23
+    },
+    {
+      "ticker": "MO",
+      "name": "Altria Group",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 1075400154,
+      "weightSum": 1.49,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.76
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.37
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.33
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.03
+        }
+      ],
+      "avgWeight": 0.37
+    },
+    {
+      "ticker": "APPLI",
+      "name": "Applied Matls",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 1020210259,
+      "weightSum": 6.139999999999999,
+      "gurus": [
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 3.05
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 1.55
+        },
+        {
+          "id": "david-tepper",
+          "name": "大卫·泰珀",
+          "weight": 1.52
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 1.53
+    },
+    {
+      "ticker": "EOG",
+      "name": "Eog Res",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 915809383,
+      "weightSum": 1.26,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.7
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.32
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.23
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.32
+    },
+    {
+      "ticker": "LMT",
+      "name": "Lockheed Martin",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 819417880,
+      "weightSum": 0.53,
+      "gurus": [
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.23
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.2
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.08
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.13
+    },
+    {
+      "ticker": "KEYS",
+      "name": "Keysight Technol",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 403344306,
+      "weightSum": 5.08,
+      "gurus": [
+        {
+          "id": "daniel-loeb",
+          "name": "丹尼尔·勒布",
+          "weight": 4.52
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.31
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.24
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 1.27
+    },
+    {
+      "ticker": "ROIV",
+      "name": "Roivant Sciences",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 358061734,
+      "weightSum": 2.3,
+      "gurus": [
+        {
+          "id": "david-einhorn",
+          "name": "大卫·爱因霍恩",
+          "weight": 1.16
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.66
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.31
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.17
+        }
+      ],
+      "avgWeight": 0.57
+    },
+    {
+      "ticker": "B",
+      "name": "Barrick Mng",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 348900529,
+      "weightSum": 1.09,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.65
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.24
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.19
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.27
+    },
+    {
+      "ticker": "CI",
+      "name": "Cigna Group",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 144948183,
+      "weightSum": 1.04,
+      "gurus": [
+        {
+          "id": "david-einhorn",
+          "name": "大卫·爱因霍恩",
+          "weight": 0.68
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.19
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.15
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.26
+    },
+    {
+      "ticker": "CAH",
+      "name": "Cardinal Health",
+      "sector": "其他",
+      "holders": 4,
+      "totalValue": 101334288,
+      "weightSum": 0.45999999999999996,
+      "gurus": [
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.21
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.15
+        },
+        {
+          "id": "mason-hawkins",
+          "name": "梅森·霍金斯",
+          "weight": 0.09
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.11
+    },
+    {
+      "ticker": "DBX",
+      "name": "Dbx Etf Tr",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 72911750682,
+      "weightSum": 10.42,
+      "gurus": [
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 9.66
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.53
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.23
+        }
+      ],
+      "avgWeight": 3.47
+    },
+    {
+      "ticker": "IBIT",
+      "name": "Ishares Bitcoin ",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 62592862772,
+      "weightSum": 14.31,
+      "gurus": [
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 8.0
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 4.6
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 1.71
+        }
+      ],
+      "avgWeight": 4.77
+    },
+    {
+      "ticker": "SELEC",
+      "name": "Select Sector Sp",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 8054140342,
+      "weightSum": 3.39,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 2.08
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.89
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.42
+        }
+      ],
+      "avgWeight": 1.13
+    },
+    {
+      "ticker": "KHC",
+      "name": "Kraft Heinz",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 7532030161,
+      "weightSum": 6.87,
+      "gurus": [
+        {
+          "id": "mason-hawkins",
+          "name": "梅森·霍金斯",
+          "weight": 4.25
+        },
+        {
+          "id": "warren-buffett",
+          "name": "沃伦·巴菲特",
+          "weight": 2.43
+        },
+        {
+          "id": "bill-gates",
+          "name": "比尔·盖茨",
+          "weight": 0.19
+        }
+      ],
+      "avgWeight": 2.29
+    },
+    {
+      "ticker": "CANAD",
+      "name": "Canada Goose Hld",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 6315923899,
+      "weightSum": 21.05,
+      "gurus": [
+        {
+          "id": "bill-gates",
+          "name": "比尔·盖茨",
+          "weight": 20.61
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.26
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.18
+        }
+      ],
+      "avgWeight": 7.02
+    },
+    {
+      "ticker": "AADX",
+      "name": "Applied Aerospac",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 6150213527,
+      "weightSum": 2.11,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 1.02
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.6
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.49
+        }
+      ],
+      "avgWeight": 0.7
+    },
+    {
+      "ticker": "AMX",
+      "name": "America Movil Sa",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 4293718829,
+      "weightSum": 2.26,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 1.37
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.76
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.13
+        }
+      ],
+      "avgWeight": 0.75
+    },
+    {
+      "ticker": "JNJ",
+      "name": "强生",
+      "sector": "医疗健康",
+      "holders": 3,
+      "totalValue": 4042577279,
+      "weightSum": 1.59,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.78
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.41
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.4
+        }
+      ],
+      "avgWeight": 0.53
+    },
+    {
+      "ticker": "FA",
+      "name": "First Advantage ",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 3946054620,
+      "weightSum": 1.1500000000000001,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.42
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.39
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.34
+        }
+      ],
+      "avgWeight": 0.38
+    },
+    {
+      "ticker": "SRTA",
+      "name": "Strata Critical ",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 3923633399,
+      "weightSum": 1.59,
+      "gurus": [
+        {
+          "id": "daniel-loeb",
+          "name": "丹尼尔·勒布",
+          "weight": 0.56
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.54
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.49
+        }
+      ],
+      "avgWeight": 0.53
+    },
+    {
+      "ticker": "BE",
+      "name": "Bloom Energy",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 3365663519,
+      "weightSum": 1.03,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.61
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.41
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.34
+    },
+    {
+      "ticker": "XOM",
+      "name": "埃克森美孚",
+      "sector": "能源",
+      "holders": 3,
+      "totalValue": 2911322122,
+      "weightSum": 0.8400000000000001,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.36
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.28
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.2
+        }
+      ],
+      "avgWeight": 0.28
+    },
+    {
+      "ticker": "NET",
+      "name": "Cloudflare",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 2858725439,
+      "weightSum": 1.4300000000000002,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.71
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.55
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.17
+        }
+      ],
+      "avgWeight": 0.48
+    },
+    {
+      "ticker": "MELI",
+      "name": "Mercadolibre",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 2790647671,
+      "weightSum": 3.1100000000000003,
+      "gurus": [
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 2.1
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.74
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.27
+        }
+      ],
+      "avgWeight": 1.04
+    },
+    {
+      "ticker": "KR",
+      "name": "Kroger",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 2763704193,
+      "weightSum": 1.02,
+      "gurus": [
+        {
+          "id": "warren-buffett",
+          "name": "沃伦·巴菲特",
+          "weight": 0.67
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.33
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.34
+    },
+    {
+      "ticker": "CRWV",
+      "name": "Coreweave",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 2685882332,
+      "weightSum": 2.03,
+      "gurus": [
+        {
+          "id": "david-tepper",
+          "name": "大卫·泰珀",
+          "weight": 1.4
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.32
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.31
+        }
+      ],
+      "avgWeight": 0.68
+    },
+    {
+      "ticker": "BA",
+      "name": "波音",
+      "sector": "工业",
+      "holders": 3,
+      "totalValue": 2411903269,
+      "weightSum": 3.09,
+      "gurus": [
+        {
+          "id": "david-tepper",
+          "name": "大卫·泰珀",
+          "weight": 1.87
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 1.0
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.22
+        }
+      ],
+      "avgWeight": 1.03
+    },
+    {
+      "ticker": "BLK",
+      "name": "贝莱德",
+      "sector": "金融",
+      "holders": 3,
+      "totalValue": 2220319158,
+      "weightSum": 0.9299999999999999,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.41
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.35
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.17
+        }
+      ],
+      "avgWeight": 0.31
+    },
+    {
+      "ticker": "NORTH",
+      "name": "North Amern Cons",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1940959378,
+      "weightSum": 0.9199999999999999,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.55
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.29
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.08
+        }
+      ],
+      "avgWeight": 0.31
+    },
+    {
+      "ticker": "SNPS",
+      "name": "Synopsys",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1850918731,
+      "weightSum": 0.74,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.35
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.26
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.13
+        }
+      ],
+      "avgWeight": 0.25
+    },
+    {
+      "ticker": "ZS",
+      "name": "Zscaler",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1799750946,
+      "weightSum": 1.0,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.47
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.46
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.07
+        }
+      ],
+      "avgWeight": 0.33
+    },
+    {
+      "ticker": "ROYAL",
+      "name": "Royal Bk Cda",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1677618201,
+      "weightSum": 0.64,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.27
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.23
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.14
+        }
+      ],
+      "avgWeight": 0.21
+    },
+    {
+      "ticker": "FCX",
+      "name": "Freeport Mcmoran",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1659450051,
+      "weightSum": 0.7,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.41
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.19
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.1
+        }
+      ],
+      "avgWeight": 0.23
+    },
+    {
+      "ticker": "NXPI",
+      "name": "Nxp Semiconducto",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1650121427,
+      "weightSum": 0.68,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.45
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.14
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.09
+        }
+      ],
+      "avgWeight": 0.23
+    },
+    {
+      "ticker": "BMY",
+      "name": "Bristol-Myers Sq",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1641632840,
+      "weightSum": 0.97,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.73
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.22
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.32
+    },
+    {
+      "ticker": "UNP",
+      "name": "联合太平洋",
+      "sector": "工业",
+      "holders": 3,
+      "totalValue": 1587831630,
+      "weightSum": 5.23,
+      "gurus": [
+        {
+          "id": "seth-klarman",
+          "name": "塞思·卡拉曼",
+          "weight": 4.29
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.82
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.12
+        }
+      ],
+      "avgWeight": 1.74
+    },
+    {
+      "ticker": "CVNA",
+      "name": "Carvana",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1587486967,
+      "weightSum": 2.4000000000000004,
+      "gurus": [
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 1.58
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.68
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.14
+        }
+      ],
+      "avgWeight": 0.8
+    },
+    {
+      "ticker": "CBRS",
+      "name": "Cerebras Systems",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1564015856,
+      "weightSum": 4.25,
+      "gurus": [
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 3.92
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.24
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.09
+        }
+      ],
+      "avgWeight": 1.42
+    },
+    {
+      "ticker": "GLBE",
+      "name": "Global E Online",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1537237849,
+      "weightSum": 1.04,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.49
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.39
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.16
+        }
+      ],
+      "avgWeight": 0.35
+    },
+    {
+      "ticker": "NU",
+      "name": "Nu Hldgs",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1522367356,
+      "weightSum": 6.05,
+      "gurus": [
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 5.26
+        },
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 0.69
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.1
+        }
+      ],
+      "avgWeight": 2.02
+    },
+    {
+      "ticker": "RTX",
+      "name": "Rtx",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1445056994,
+      "weightSum": 3.0,
+      "gurus": [
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 1.67
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 1.03
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.3
+        }
+      ],
+      "avgWeight": 1.0
+    },
+    {
+      "ticker": "EXPE",
+      "name": "Expedia Group",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1437468951,
+      "weightSum": 1.1900000000000002,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.55
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.34
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.3
+        }
+      ],
+      "avgWeight": 0.4
+    },
+    {
+      "ticker": "ALAB",
+      "name": "Astera Labs",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1421067837,
+      "weightSum": 0.61,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.44
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.16
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.2
+    },
+    {
+      "ticker": "NTNX",
+      "name": "Nutanix",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1401061551,
+      "weightSum": 1.04,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.56
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.31
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.17
+        }
+      ],
+      "avgWeight": 0.35
+    },
+    {
+      "ticker": "EXEL",
+      "name": "Exelixis",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1365055618,
+      "weightSum": 2.0500000000000003,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 1.62
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.26
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.17
+        }
+      ],
+      "avgWeight": 0.68
+    },
+    {
+      "ticker": "IBKR",
+      "name": "Interactive Brok",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1335190430,
+      "weightSum": 1.01,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.57
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.24
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.2
+        }
+      ],
+      "avgWeight": 0.34
+    },
+    {
+      "ticker": "PNC",
+      "name": "PNC金融服务",
+      "sector": "金融",
+      "holders": 3,
+      "totalValue": 1312248917,
+      "weightSum": 1.0,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.52
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.47
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.33
+    },
+    {
+      "ticker": "VEEV",
+      "name": "Veeva Sys",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1245398085,
+      "weightSum": 0.9400000000000001,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.46
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.46
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.31
+    },
+    {
+      "ticker": "MARAT",
+      "name": "Marathon Pete",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1221433602,
+      "weightSum": 0.8300000000000001,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.49
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.26
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.08
+        }
+      ],
+      "avgWeight": 0.28
+    },
+    {
+      "ticker": "PYPL",
+      "name": "PayPal",
+      "sector": "金融",
+      "holders": 3,
+      "totalValue": 1216647855,
+      "weightSum": 0.46,
+      "gurus": [
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.25
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.15
+        },
+        {
+          "id": "mason-hawkins",
+          "name": "梅森·霍金斯",
+          "weight": 0.06
+        }
+      ],
+      "avgWeight": 0.15
+    },
+    {
+      "ticker": "KLAC",
+      "name": "科磊",
+      "sector": "科技",
+      "holders": 3,
+      "totalValue": 1193080762,
+      "weightSum": 0.74,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.41
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.19
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.14
+        }
+      ],
+      "avgWeight": 0.25
+    },
+    {
+      "ticker": "MEDPA",
+      "name": "Medpace Hldgs",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1181513560,
+      "weightSum": 1.2,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.61
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.4
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.19
+        }
+      ],
+      "avgWeight": 0.4
+    },
+    {
+      "ticker": "HON",
+      "name": "霍尼韦尔",
+      "sector": "工业",
+      "holders": 3,
+      "totalValue": 1166669840,
+      "weightSum": 4.02,
+      "gurus": [
+        {
+          "id": "seth-klarman",
+          "name": "塞思·卡拉曼",
+          "weight": 3.48
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.44
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.1
+        }
+      ],
+      "avgWeight": 1.34
+    },
+    {
+      "ticker": "ILMN",
+      "name": "Illumina",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1117278786,
+      "weightSum": 1.08,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.39
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.39
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.3
+        }
+      ],
+      "avgWeight": 0.36
+    },
+    {
+      "ticker": "WILLI",
+      "name": "Williams Cos",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1112388020,
+      "weightSum": 0.86,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.41
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.35
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.1
+        }
+      ],
+      "avgWeight": 0.29
+    },
+    {
+      "ticker": "AMGN",
+      "name": "Amgen",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1100460605,
+      "weightSum": 0.41000000000000003,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.26
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.14
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.14
+    },
+    {
+      "ticker": "ABT",
+      "name": "Abbott Laborator",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1037472437,
+      "weightSum": 5.28,
+      "gurus": [
+        {
+          "id": "mason-hawkins",
+          "name": "梅森·霍金斯",
+          "weight": 4.54
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.41
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.33
+        }
+      ],
+      "avgWeight": 1.76
+    },
+    {
+      "ticker": "FTI",
+      "name": "Technipfmc Plc",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 1010636671,
+      "weightSum": 1.04,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.4
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.34
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.3
+        }
+      ],
+      "avgWeight": 0.35
+    },
+    {
+      "ticker": "ORLY",
+      "name": "Oreilly Automoti",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 989156613,
+      "weightSum": 0.71,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.32
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.3
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.09
+        }
+      ],
+      "avgWeight": 0.24
+    },
+    {
+      "ticker": "SPOT",
+      "name": "Spotify Technolo",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 986169566,
+      "weightSum": 0.39,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.27
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.11
+        },
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.13
+    },
+    {
+      "ticker": "ROKU",
+      "name": "Roku",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 977192942,
+      "weightSum": 1.06,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.55
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.42
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.09
+        }
+      ],
+      "avgWeight": 0.35
+    },
+    {
+      "ticker": "CPNG",
+      "name": "Coupang",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 963653022,
+      "weightSum": 3.45,
+      "gurus": [
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 2.42
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.6
+        },
+        {
+          "id": "bill-gates",
+          "name": "比尔·盖茨",
+          "weight": 0.43
+        }
+      ],
+      "avgWeight": 1.15
+    },
+    {
+      "ticker": "A",
+      "name": "Agilent Technolo",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 954955505,
+      "weightSum": 1.71,
+      "gurus": [
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 1.02
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.36
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.33
+        }
+      ],
+      "avgWeight": 0.57
+    },
+    {
+      "ticker": "NWSA",
+      "name": "News  New",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 939929528,
+      "weightSum": 0.97,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.5
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.26
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.21
+        }
+      ],
+      "avgWeight": 0.32
+    },
+    {
+      "ticker": "INSM",
+      "name": "Insmed",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 926454336,
+      "weightSum": 2.79,
+      "gurus": [
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 2.27
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.28
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.24
+        }
+      ],
+      "avgWeight": 0.93
+    },
+    {
+      "ticker": "AME",
+      "name": "Ametek",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 893268776,
+      "weightSum": 0.6,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.35
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.24
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.2
+    },
+    {
+      "ticker": "GLIBA",
+      "name": "Liberty Cap",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 891748582,
+      "weightSum": 3.87,
+      "gurus": [
+        {
+          "id": "mason-hawkins",
+          "name": "梅森·霍金斯",
+          "weight": 2.36
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 1.27
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.24
+        }
+      ],
+      "avgWeight": 1.29
+    },
+    {
+      "ticker": "PWR",
+      "name": "Quanta Svcs",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 884939556,
+      "weightSum": 0.44999999999999996,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.35
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.09
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.15
+    },
+    {
+      "ticker": "JOHNS",
+      "name": "Johnson Controls",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 884200080,
+      "weightSum": 0.8,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.32
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.27
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.21
+        }
+      ],
+      "avgWeight": 0.27
+    },
+    {
+      "ticker": "DOCU",
+      "name": "Docusign",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 877433182,
+      "weightSum": 0.9199999999999999,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.43
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.29
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.2
+        }
+      ],
+      "avgWeight": 0.31
+    },
+    {
+      "ticker": "TAC",
+      "name": "Transalta",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 863723456,
+      "weightSum": 0.52,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.26
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.17
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.09
+        }
+      ],
+      "avgWeight": 0.17
+    },
+    {
+      "ticker": "HLT",
+      "name": "希尔顿",
+      "sector": "可选消费",
+      "holders": 3,
+      "totalValue": 785289045,
+      "weightSum": 0.81,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.38
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.23
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.2
+        }
+      ],
+      "avgWeight": 0.27
+    },
+    {
+      "ticker": "ECHO",
+      "name": "Echostar",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 760256019,
+      "weightSum": 1.06,
+      "gurus": [
+        {
+          "id": "daniel-loeb",
+          "name": "丹尼尔·勒布",
+          "weight": 0.5
+        },
+        {
+          "id": "carl-icahn",
+          "name": "卡尔·伊坎",
+          "weight": 0.47
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.09
+        }
+      ],
+      "avgWeight": 0.35
+    },
+    {
+      "ticker": "FFIV",
+      "name": "F5",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 750572105,
+      "weightSum": 0.56,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.32
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.23
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.19
+    },
+    {
+      "ticker": "DECK",
+      "name": "Deckers Outdoor",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 720440346,
+      "weightSum": 1.61,
+      "gurus": [
+        {
+          "id": "david-einhorn",
+          "name": "大卫·爱因霍恩",
+          "weight": 1.11
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.3
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.2
+        }
+      ],
+      "avgWeight": 0.54
+    },
+    {
+      "ticker": "BP",
+      "name": "Bp Plc",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 655480825,
+      "weightSum": 1.3299999999999998,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.7
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.47
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.16
+        }
+      ],
+      "avgWeight": 0.44
+    },
+    {
+      "ticker": "MET",
+      "name": "Metlife",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 616490247,
+      "weightSum": 0.63,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.36
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.26
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.21
+    },
+    {
+      "ticker": "FIRST",
+      "name": "First Amern Finl",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 550154620,
+      "weightSum": 1.63,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.9
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.71
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.54
+    },
+    {
+      "ticker": "SSC",
+      "name": "Ss&C Tech Hldgs",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 549049617,
+      "weightSum": 0.44,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.22
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.21
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.15
+    },
+    {
+      "ticker": "MNST",
+      "name": "Monster Beverage",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 428977549,
+      "weightSum": 2.6100000000000003,
+      "gurus": [
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 2.12
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.25
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.24
+        }
+      ],
+      "avgWeight": 0.87
+    },
+    {
+      "ticker": "GILD",
+      "name": "Gilead Sciences",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 420557543,
+      "weightSum": 1.12,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.66
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.26
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.2
+        }
+      ],
+      "avgWeight": 0.37
+    },
+    {
+      "ticker": "MKSI",
+      "name": "Mks .",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 374257111,
+      "weightSum": 0.7300000000000001,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.55
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.17
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.24
+    },
+    {
+      "ticker": "MADIS",
+      "name": "Madison Square G",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 299179549,
+      "weightSum": 1.05,
+      "gurus": [
+        {
+          "id": "bill-gates",
+          "name": "比尔·盖茨",
+          "weight": 0.8
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.18
+        },
+        {
+          "id": "mason-hawkins",
+          "name": "梅森·霍金斯",
+          "weight": 0.07
+        }
+      ],
+      "avgWeight": 0.35
+    },
+    {
+      "ticker": "CVS",
+      "name": "Cvs Health",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 267477137,
+      "weightSum": 0.6900000000000001,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.51
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.17
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.23
+    },
+    {
+      "ticker": "HAS",
+      "name": "Hasbro",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 254944681,
+      "weightSum": 0.5800000000000001,
+      "gurus": [
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.3
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.27
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.19
+    },
+    {
+      "ticker": "FLEX",
+      "name": "Flex",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 250629263,
+      "weightSum": 4.96,
+      "gurus": [
+        {
+          "id": "daniel-loeb",
+          "name": "丹尼尔·勒布",
+          "weight": 4.79
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.16
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 1.65
+    },
+    {
+      "ticker": "BWA",
+      "name": "Borgwarner",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 217933974,
+      "weightSum": 0.5900000000000001,
+      "gurus": [
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.23
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.19
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.17
+        }
+      ],
+      "avgWeight": 0.2
+    },
+    {
+      "ticker": "FIDEL",
+      "name": "Fidelity Comwlth",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 209302067,
+      "weightSum": 0.62,
+      "gurus": [
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.26
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.22
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.14
+        }
+      ],
+      "avgWeight": 0.21
+    },
+    {
+      "ticker": "ZTS",
+      "name": "Zoetis",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 204756504,
+      "weightSum": 0.6000000000000001,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.25
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.18
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.17
+        }
+      ],
+      "avgWeight": 0.2
+    },
+    {
+      "ticker": "VTRS",
+      "name": "Viatris",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 188587190,
+      "weightSum": 2.5700000000000003,
+      "gurus": [
+        {
+          "id": "david-einhorn",
+          "name": "大卫·爱因霍恩",
+          "weight": 2.14
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.23
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.2
+        }
+      ],
+      "avgWeight": 0.86
+    },
+    {
+      "ticker": "MCHP",
+      "name": "Microchip Techno",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 161792193,
+      "weightSum": 0.44999999999999996,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.29
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.15
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.15
+    },
+    {
+      "ticker": "JBL",
+      "name": "Jabil",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 133094435,
+      "weightSum": 0.53,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.28
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.24
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.18
+    },
+    {
+      "ticker": "HAL",
+      "name": "Halliburton",
+      "sector": "其他",
+      "holders": 3,
+      "totalValue": 125712936,
+      "weightSum": 0.53,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.33
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.19
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.18
+    },
+    {
+      "ticker": "CHUBB",
+      "name": "Chubb Limited",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 12553286010,
+      "weightSum": 4.32,
+      "gurus": [
+        {
+          "id": "warren-buffett",
+          "name": "沃伦·巴菲特",
+          "weight": 3.66
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.66
+        }
+      ],
+      "avgWeight": 2.16
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networ",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 4043231968,
+      "weightSum": 1.02,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.52
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.5
+        }
+      ],
+      "avgWeight": 0.51
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius Group N.V",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 3645433042,
+      "weightSum": 1.27,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.85
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.42
+        }
+      ],
+      "avgWeight": 0.64
+    },
+    {
+      "ticker": "INTR",
+      "name": "Inter &",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 3038630341,
+      "weightSum": 0.75,
+      "gurus": [
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.38
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.37
+        }
+      ],
+      "avgWeight": 0.38
+    },
+    {
+      "ticker": "DE",
+      "name": "迪尔",
+      "sector": "工业",
+      "holders": 2,
+      "totalValue": 2939103715,
+      "weightSum": 8.06,
+      "gurus": [
+        {
+          "id": "bill-gates",
+          "name": "比尔·盖茨",
+          "weight": 7.99
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.07
+        }
+      ],
+      "avgWeight": 4.03
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Robinhood",
+      "sector": "金融",
+      "holders": 2,
+      "totalValue": 2871911257,
+      "weightSum": 0.6799999999999999,
+      "gurus": [
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.36
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.32
+        }
+      ],
+      "avgWeight": 0.34
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings Plc",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 2736085201,
+      "weightSum": 0.55,
+      "gurus": [
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.35
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.2
+        }
+      ],
+      "avgWeight": 0.28
+    },
+    {
+      "ticker": "SPY",
+      "name": "标普500 ETF",
+      "sector": "ETF",
+      "holders": 2,
+      "totalValue": 2695704583,
+      "weightSum": 15.23,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 14.22
+        },
+        {
+          "id": "daniel-loeb",
+          "name": "丹尼尔·勒布",
+          "weight": 1.01
+        }
+      ],
+      "avgWeight": 7.62
+    },
+    {
+      "ticker": "MDB",
+      "name": "Mongodb",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 2564986209,
+      "weightSum": 0.5700000000000001,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.32
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.25
+        }
+      ],
+      "avgWeight": 0.29
+    },
+    {
+      "ticker": "BN",
+      "name": "Brookfield",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 2417180766,
+      "weightSum": 17.630000000000003,
+      "gurus": [
+        {
+          "id": "bill-ackman",
+          "name": "比尔·阿克曼",
+          "weight": 17.62
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 8.82
+    },
+    {
+      "ticker": "STT",
+      "name": "道富银行",
+      "sector": "金融",
+      "holders": 2,
+      "totalValue": 2388365383,
+      "weightSum": 0.33,
+      "gurus": [
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.32
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.17
+    },
+    {
+      "ticker": "BABA",
+      "name": "阿里巴巴",
+      "sector": "可选消费",
+      "holders": 2,
+      "totalValue": 2386368520,
+      "weightSum": 2.92,
+      "gurus": [
+        {
+          "id": "david-tepper",
+          "name": "大卫·泰珀",
+          "weight": 2.63
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.29
+        }
+      ],
+      "avgWeight": 1.46
+    },
+    {
+      "ticker": "AESI",
+      "name": "Atlas Energy Sol",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 2192930366,
+      "weightSum": 0.8099999999999999,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.72
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.09
+        }
+      ],
+      "avgWeight": 0.4
+    },
+    {
+      "ticker": "QSR",
+      "name": "Restaurant Brand",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 2153605194,
+      "weightSum": 21.71,
+      "gurus": [
+        {
+          "id": "bill-ackman",
+          "name": "比尔·阿克曼",
+          "weight": 12.2
+        },
+        {
+          "id": "seth-klarman",
+          "name": "塞思·卡拉曼",
+          "weight": 9.51
+        }
+      ],
+      "avgWeight": 10.86
+    },
+    {
+      "ticker": "QCOM",
+      "name": "高通",
+      "sector": "科技",
+      "holders": 2,
+      "totalValue": 1963160386,
+      "weightSum": 1.1099999999999999,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.87
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.24
+        }
+      ],
+      "avgWeight": 0.55
+    },
+    {
+      "ticker": "SKHY",
+      "name": "Sk Hynix",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 1931442132,
+      "weightSum": 0.28,
+      "gurus": [
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.26
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.14
+    },
+    {
+      "ticker": "CRDO",
+      "name": "Credo Technology",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 1753610221,
+      "weightSum": 1.78,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 1.68
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.1
+        }
+      ],
+      "avgWeight": 0.89
+    },
+    {
+      "ticker": "PDD",
+      "name": "拼多多",
+      "sector": "可选消费",
+      "holders": 2,
+      "totalValue": 1616961244,
+      "weightSum": 24.33,
+      "gurus": [
+        {
+          "id": "li-lu",
+          "name": "李录",
+          "weight": 24.24
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.09
+        }
+      ],
+      "avgWeight": 12.16
+    },
+    {
+      "ticker": "IREN",
+      "name": "Iren Limited",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 1489430642,
+      "weightSum": 0.43,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.25
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.18
+        }
+      ],
+      "avgWeight": 0.21
+    },
+    {
+      "ticker": "HUM",
+      "name": "Humana",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 1337159408,
+      "weightSum": 0.45000000000000007,
+      "gurus": [
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.28
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.17
+        }
+      ],
+      "avgWeight": 0.23
+    },
+    {
+      "ticker": "SUPER",
+      "name": "Super Group Sghc",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 1326401350,
+      "weightSum": 0.67,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.53
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.14
+        }
+      ],
+      "avgWeight": 0.34
+    },
+    {
+      "ticker": "ACCH",
+      "name": "Accendra Health",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 1260515119,
+      "weightSum": 0.38,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.3
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.08
+        }
+      ],
+      "avgWeight": 0.19
+    },
+    {
+      "ticker": "HHH",
+      "name": "Howard Hughes Ho",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 1250611356,
+      "weightSum": 8.879999999999999,
+      "gurus": [
+        {
+          "id": "bill-ackman",
+          "name": "比尔·阿克曼",
+          "weight": 8.7
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.18
+        }
+      ],
+      "avgWeight": 4.44
+    },
+    {
+      "ticker": "NTRA",
+      "name": "Natera",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 1242174542,
+      "weightSum": 2.8,
+      "gurus": [
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 2.36
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.44
+        }
+      ],
+      "avgWeight": 1.4
+    },
+    {
+      "ticker": "BFC",
+      "name": "Bank First",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 1210392425,
+      "weightSum": 0.75,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.51
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.24
+        }
+      ],
+      "avgWeight": 0.38
+    },
+    {
+      "ticker": "RBRK",
+      "name": "Rubrik .",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 1204441384,
+      "weightSum": 0.81,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.54
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.27
+        }
+      ],
+      "avgWeight": 0.41
+    },
+    {
+      "ticker": "W",
+      "name": "Wayfair",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 1182229839,
+      "weightSum": 1.2999999999999998,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.95
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.35
+        }
+      ],
+      "avgWeight": 0.65
+    },
+    {
+      "ticker": "ATO",
+      "name": "Atmos Energy",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 1142790402,
+      "weightSum": 0.72,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.46
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.26
+        }
+      ],
+      "avgWeight": 0.36
+    },
+    {
+      "ticker": "NVO",
+      "name": "Novo-Nordisk A S",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 1099282282,
+      "weightSum": 0.5,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.38
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.12
+        }
+      ],
+      "avgWeight": 0.25
+    },
+    {
+      "ticker": "RBLX",
+      "name": "Roblox",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 1050774418,
+      "weightSum": 0.92,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.55
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.37
+        }
+      ],
+      "avgWeight": 0.46
+    },
+    {
+      "ticker": "TEL",
+      "name": "Te Connectivity ",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 1038128960,
+      "weightSum": 0.8,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.45
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.35
+        }
+      ],
+      "avgWeight": 0.4
+    },
+    {
+      "ticker": "ALLY",
+      "name": "Ally Finl",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 1016826542,
+      "weightSum": 0.34,
+      "gurus": [
+        {
+          "id": "warren-buffett",
+          "name": "沃伦·巴菲特",
+          "weight": 0.33
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.17
+    },
+    {
+      "ticker": "CRCL",
+      "name": "Circle Internet ",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 1002364878,
+      "weightSum": 0.63,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.53
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.1
+        }
+      ],
+      "avgWeight": 0.32
+    },
+    {
+      "ticker": "VERX",
+      "name": "Vertex",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 1001065666,
+      "weightSum": 0.57,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.47
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.1
+        }
+      ],
+      "avgWeight": 0.28
+    },
+    {
+      "ticker": "VIK",
+      "name": "Viking Holdings",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 959607145,
+      "weightSum": 0.79,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.47
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.32
+        }
+      ],
+      "avgWeight": 0.4
+    },
+    {
+      "ticker": "EQIX",
+      "name": "Equinix",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 956969081,
+      "weightSum": 0.98,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.73
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.25
+        }
+      ],
+      "avgWeight": 0.49
+    },
+    {
+      "ticker": "CMI",
+      "name": "Cummins",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 956453235,
+      "weightSum": 0.46,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.45
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.23
+    },
+    {
+      "ticker": "LYB",
+      "name": "Lyondellbasell I",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 948662595,
+      "weightSum": 0.61,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.43
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.18
+        }
+      ],
+      "avgWeight": 0.3
+    },
+    {
+      "ticker": "EWBC",
+      "name": "East West Bancor",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 942698589,
+      "weightSum": 9.379999999999999,
+      "gurus": [
+        {
+          "id": "li-lu",
+          "name": "李录",
+          "weight": 9.1
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.28
+        }
+      ],
+      "avgWeight": 4.69
+    },
+    {
+      "ticker": "EME",
+      "name": "Emcor Group",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 941310311,
+      "weightSum": 0.63,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.42
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.21
+        }
+      ],
+      "avgWeight": 0.32
+    },
+    {
+      "ticker": "HUNT",
+      "name": "Hunt J B Trans S",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 931444022,
+      "weightSum": 0.59,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.41
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.18
+        }
+      ],
+      "avgWeight": 0.29
+    },
+    {
+      "ticker": "HPQ",
+      "name": "Hp",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 928936578,
+      "weightSum": 0.6000000000000001,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.4
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.2
+        }
+      ],
+      "avgWeight": 0.3
+    },
+    {
+      "ticker": "WCC",
+      "name": "Wesco Intl",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 917216779,
+      "weightSum": 5.43,
+      "gurus": [
+        {
+          "id": "seth-klarman",
+          "name": "塞思·卡拉曼",
+          "weight": 5.12
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.31
+        }
+      ],
+      "avgWeight": 2.71
+    },
+    {
+      "ticker": "DOW",
+      "name": "Dow Hldgs",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 914906461,
+      "weightSum": 0.6,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.38
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.22
+        }
+      ],
+      "avgWeight": 0.3
+    },
+    {
+      "ticker": "SYY",
+      "name": "Sysco",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 914164261,
+      "weightSum": 0.47,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.38
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.09
+        }
+      ],
+      "avgWeight": 0.23
+    },
+    {
+      "ticker": "CIEN",
+      "name": "Ciena",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 909141228,
+      "weightSum": 0.42,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.31
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.11
+        }
+      ],
+      "avgWeight": 0.21
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 883425420,
+      "weightSum": 0.13,
+      "gurus": [
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.12
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.07
+    },
+    {
+      "ticker": "PKBK",
+      "name": "Parke Bancorp",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 875032385,
+      "weightSum": 0.37,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.28
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.09
+        }
+      ],
+      "avgWeight": 0.18
+    },
+    {
+      "ticker": "PM",
+      "name": "Philip Morris In",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 856626375,
+      "weightSum": 3.02,
+      "gurus": [
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 2.79
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.23
+        }
+      ],
+      "avgWeight": 1.51
+    },
+    {
+      "ticker": "SOBO",
+      "name": "South Bow",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 845261958,
+      "weightSum": 0.65,
+      "gurus": [
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.56
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.09
+        }
+      ],
+      "avgWeight": 0.33
+    },
+    {
+      "ticker": "IT",
+      "name": "Gartner",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 822662991,
+      "weightSum": 0.53,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.36
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.17
+        }
+      ],
+      "avgWeight": 0.27
+    },
+    {
+      "ticker": "VTI",
+      "name": "全市场 ETF",
+      "sector": "ETF",
+      "holders": 2,
+      "totalValue": 801670110,
+      "weightSum": 0.5900000000000001,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.34
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.25
+        }
+      ],
+      "avgWeight": 0.3
+    },
+    {
+      "ticker": "LOW",
+      "name": "劳氏",
+      "sector": "可选消费",
+      "holders": 2,
+      "totalValue": 795792600,
+      "weightSum": 0.48,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.41
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.07
+        }
+      ],
+      "avgWeight": 0.24
+    },
+    {
+      "ticker": "ES",
+      "name": "Eversource Energ",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 784059179,
+      "weightSum": 0.77,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.44
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.33
+        }
+      ],
+      "avgWeight": 0.39
+    },
+    {
+      "ticker": "ARW",
+      "name": "Arrow Electrs",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 763113706,
+      "weightSum": 0.37,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.36
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.18
+    },
+    {
+      "ticker": "MOH",
+      "name": "Molina Healthcar",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 740192984,
+      "weightSum": 1.99,
+      "gurus": [
+        {
+          "id": "seth-klarman",
+          "name": "塞思·卡拉曼",
+          "weight": 1.68
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.31
+        }
+      ],
+      "avgWeight": 0.99
+    },
+    {
+      "ticker": "TT",
+      "name": "特灵科技",
+      "sector": "工业",
+      "holders": 2,
+      "totalValue": 727188050,
+      "weightSum": 0.35000000000000003,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.34
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.18
+    },
+    {
+      "ticker": "OKTA",
+      "name": "Okta",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 723483796,
+      "weightSum": 0.35000000000000003,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.28
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.07
+        }
+      ],
+      "avgWeight": 0.18
+    },
+    {
+      "ticker": "CL",
+      "name": "Colgate Palmoliv",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 720270552,
+      "weightSum": 0.5700000000000001,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.3
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.27
+        }
+      ],
+      "avgWeight": 0.29
+    },
+    {
+      "ticker": "GH",
+      "name": "Guardant Health",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 713427864,
+      "weightSum": 0.28,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.2
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.08
+        }
+      ],
+      "avgWeight": 0.14
+    },
+    {
+      "ticker": "BSP",
+      "name": "Bending Spoons S",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 709371305,
+      "weightSum": 0.33,
+      "gurus": [
+        {
+          "id": "warren-buffett",
+          "name": "沃伦·巴菲特",
+          "weight": 0.23
+        },
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 0.1
+        }
+      ],
+      "avgWeight": 0.17
+    },
+    {
+      "ticker": "FIVE",
+      "name": "Five Below",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 687159492,
+      "weightSum": 0.55,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.29
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.26
+        }
+      ],
+      "avgWeight": 0.28
+    },
+    {
+      "ticker": "S",
+      "name": "Sentinelone",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 680586202,
+      "weightSum": 0.54,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.31
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.23
+        }
+      ],
+      "avgWeight": 0.27
+    },
+    {
+      "ticker": "BBY",
+      "name": "Best Buy",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 675996104,
+      "weightSum": 0.54,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.27
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.27
+        }
+      ],
+      "avgWeight": 0.27
+    },
+    {
+      "ticker": "EIX",
+      "name": "Edison Intl",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 657086374,
+      "weightSum": 0.85,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.6
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.25
+        }
+      ],
+      "avgWeight": 0.42
+    },
+    {
+      "ticker": "ADP",
+      "name": "ADP",
+      "sector": "工业",
+      "holders": 2,
+      "totalValue": 648318031,
+      "weightSum": 0.52,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.26
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.26
+        }
+      ],
+      "avgWeight": 0.26
+    },
+    {
+      "ticker": "LNG",
+      "name": "Cheniere Energy",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 645026361,
+      "weightSum": 0.45,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.26
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.19
+        }
+      ],
+      "avgWeight": 0.23
+    },
+    {
+      "ticker": "ZM",
+      "name": "Zoom Communicati",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 639051546,
+      "weightSum": 0.52,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.29
+        },
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.23
+        }
+      ],
+      "avgWeight": 0.26
+    },
+    {
+      "ticker": "SXC",
+      "name": "Suncoke Energy",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 627772618,
+      "weightSum": 0.44999999999999996,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.24
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.21
+        }
+      ],
+      "avgWeight": 0.22
+    },
+    {
+      "ticker": "OC",
+      "name": "Owens Corning Ne",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 605834442,
+      "weightSum": 0.43000000000000005,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.26
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.17
+        }
+      ],
+      "avgWeight": 0.22
+    },
+    {
+      "ticker": "CORT",
+      "name": "Corcept Therapeu",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 589777445,
+      "weightSum": 1.38,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 1.21
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.17
+        }
+      ],
+      "avgWeight": 0.69
+    },
+    {
+      "ticker": "CCI",
+      "name": "Crown Castle",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 589643351,
+      "weightSum": 0.45999999999999996,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.24
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.22
+        }
+      ],
+      "avgWeight": 0.23
+    },
+    {
+      "ticker": "BDX",
+      "name": "Becton Dickinson",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 588212795,
+      "weightSum": 0.27,
+      "gurus": [
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.2
+        },
+        {
+          "id": "ken-griffin",
+          "name": "肯·格里芬",
+          "weight": 0.07
+        }
+      ],
+      "avgWeight": 0.14
+    },
+    {
+      "ticker": "CM",
+      "name": "Canadian Imperia",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 582181407,
+      "weightSum": 0.31,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.27
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.04
+        }
+      ],
+      "avgWeight": 0.15
+    },
+    {
+      "ticker": "NVR",
+      "name": "Nvr",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 581954682,
+      "weightSum": 0.26,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.24
+        },
+        {
+          "id": "warren-buffett",
+          "name": "沃伦·巴菲特",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.13
+    },
+    {
+      "ticker": "PSA",
+      "name": "Public Storage",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 576869006,
+      "weightSum": 0.46,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.23
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.23
+        }
+      ],
+      "avgWeight": 0.23
+    },
+    {
+      "ticker": "ODFL",
+      "name": "Old Dominion Fre",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 561880400,
+      "weightSum": 0.42000000000000004,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.23
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.19
+        }
+      ],
+      "avgWeight": 0.21
+    },
+    {
+      "ticker": "GEV",
+      "name": "Ge Vernova",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 552785024,
+      "weightSum": 2.75,
+      "gurus": [
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 2.73
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 1.38
+    },
+    {
+      "ticker": "MMM",
+      "name": "3M",
+      "sector": "工业",
+      "holders": 2,
+      "totalValue": 547390470,
+      "weightSum": 0.26,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.25
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.13
+    },
+    {
+      "ticker": "EG",
+      "name": "Everest Group",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 538111367,
+      "weightSum": 0.37,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.24
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.13
+        }
+      ],
+      "avgWeight": 0.18
+    },
+    {
+      "ticker": "FERG",
+      "name": "Ferguson Enterpr",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 533876787,
+      "weightSum": 7.25,
+      "gurus": [
+        {
+          "id": "seth-klarman",
+          "name": "塞思·卡拉曼",
+          "weight": 6.93
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.32
+        }
+      ],
+      "avgWeight": 3.62
+    },
+    {
+      "ticker": "ITW",
+      "name": "Illinois Tool Wk",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 530167207,
+      "weightSum": 0.27,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.25
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.02
+        }
+      ],
+      "avgWeight": 0.14
+    },
+    {
+      "ticker": "LPX",
+      "name": "Louisiana Pac",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 493228035,
+      "weightSum": 1.12,
+      "gurus": [
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 1.0
+        },
+        {
+          "id": "warren-buffett",
+          "name": "沃伦·巴菲特",
+          "weight": 0.12
+        }
+      ],
+      "avgWeight": 0.56
+    },
+    {
+      "ticker": "ICE",
+      "name": "洲际交易所",
+      "sector": "金融",
+      "holders": 2,
+      "totalValue": 487114274,
+      "weightSum": 0.24000000000000002,
+      "gurus": [
+        {
+          "id": "cliff-asness",
+          "name": "克里福德·阿斯尼斯",
+          "weight": 0.23
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.01
+        }
+      ],
+      "avgWeight": 0.12
+    },
+    {
+      "ticker": "VANEC",
+      "name": "Vaneck Etf Trust",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 422257723,
+      "weightSum": 0.8200000000000001,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.42
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.4
+        }
+      ],
+      "avgWeight": 0.41
+    },
+    {
+      "ticker": "PETRO",
+      "name": "Petroleo Brasile",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 376174131,
+      "weightSum": 1.3199999999999998,
+      "gurus": [
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.85
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.47
+        }
+      ],
+      "avgWeight": 0.66
+    },
+    {
+      "ticker": "NBIX",
+      "name": "Neurocrine Biosc",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 357482963,
+      "weightSum": 0.87,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.71
+        },
+        {
+          "id": "ray-dalio",
+          "name": "瑞·达利欧",
+          "weight": 0.16
+        }
+      ],
+      "avgWeight": 0.43
+    },
+    {
+      "ticker": "UNTY",
+      "name": "Unity Bancorp",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 348200258,
+      "weightSum": 0.65,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.39
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.26
+        }
+      ],
+      "avgWeight": 0.33
+    },
+    {
+      "ticker": "SHW",
+      "name": "Sherwin Williams",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 323978284,
+      "weightSum": 2.31,
+      "gurus": [
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 1.9
+        },
+        {
+          "id": "chase-coleman",
+          "name": "蔡斯·科尔曼",
+          "weight": 0.41
+        }
+      ],
+      "avgWeight": 1.16
+    },
+    {
+      "ticker": "FLR",
+      "name": "Fluor",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 313652926,
+      "weightSum": 6.9399999999999995,
+      "gurus": [
+        {
+          "id": "david-einhorn",
+          "name": "大卫·爱因霍恩",
+          "weight": 6.21
+        },
+        {
+          "id": "lee-ainslie",
+          "name": "李·安斯利",
+          "weight": 0.73
+        }
+      ],
+      "avgWeight": 3.47
+    },
+    {
+      "ticker": "HL",
+      "name": "Hecla Mining Com",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 309927812,
+      "weightSum": 0.77,
+      "gurus": [
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.44
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.33
+        }
+      ],
+      "avgWeight": 0.39
+    },
+    {
+      "ticker": "CSX",
+      "name": "CSX运输",
+      "sector": "工业",
+      "holders": 2,
+      "totalValue": 299120926,
+      "weightSum": 0.5700000000000001,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.33
+        },
+        {
+          "id": "jim-simons",
+          "name": "吉姆·西蒙斯",
+          "weight": 0.24
+        }
+      ],
+      "avgWeight": 0.29
+    },
+    {
+      "ticker": "WEC",
+      "name": "Wec Energy Group",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 286003190,
+      "weightSum": 0.5800000000000001,
+      "gurus": [
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.39
+        },
+        {
+          "id": "joel-greenblatt",
+          "name": "乔尔·格林布拉特",
+          "weight": 0.19
+        }
+      ],
+      "avgWeight": 0.29
+    },
+    {
+      "ticker": "WST",
+      "name": "West Pharmaceuti",
+      "sector": "其他",
+      "holders": 2,
+      "totalValue": 285375826,
+      "weightSum": 0.76,
+      "gurus": [
+        {
+          "id": "bill-gates",
+          "name": "比尔·盖茨",
+          "weight": 0.55
+        },
+        {
+          "id": "steve-cohen",
+          "name": "史蒂夫·科恩",
+          "weight": 0.21
+        }
+      ],
+      "avgWeight": 0.38
+    }
+  ]
+}
