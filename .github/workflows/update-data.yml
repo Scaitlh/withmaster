@@ -1,19 +1,27 @@
-name: Sync 13F data
+name: Sync 13F data and Deploy
 
 on:
   schedule:
-    # 每天 03:17 UTC（北京时间 11:17）检查并同步最新 SEC 13F 报告
+    # 每天 03:17 UTC（北京时间 11:17）同步最新 SEC 13F 报告并直接发布
     - cron: '17 3 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
-  actions: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
-  sync:
+  sync-and-deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -27,7 +35,6 @@ jobs:
         run: python scripts/fetch_13f.py
 
       - name: Commit data snapshot
-        id: commit
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: 'chore: sync 13F snapshot'
@@ -35,10 +42,25 @@ jobs:
           commit_user_name: withmaster-bot
           commit_user_email: bot@users.noreply.github.com
 
-      # Commits made with GITHUB_TOKEN do not trigger other workflows by design.
-      # Dispatch the deploy explicitly so new data actually reaches the site.
-      - name: Redeploy site after data change
-        if: steps.commit.outputs.changes_detected == 'true'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run deploy.yml --ref main
+      # Build and deploy in the SAME run. No cross-workflow trigger, no webhook,
+      # so GITHUB_TOKEN's commit cannot break the chain.
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Build site
+        run: npm ci && npm run build
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
