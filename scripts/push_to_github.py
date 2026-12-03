@@ -89,9 +89,15 @@ def main() -> None:
             print(f"  {i}/{len(files)}")
 
     tree_resp = request("POST", f"/repos/{OWNER}/{REPO}/git/trees", {"tree": tree})
+    try:
+        ref = request("GET", f"/repos/{OWNER}/{REPO}/git/ref/heads/{branch}")
+        parents = [ref["object"]["sha"]]
+    except RuntimeError:
+        parents = []
     commit = request("POST", f"/repos/{OWNER}/{REPO}/git/commits", {
         "message": "feat: WithMaster - 13F tracker with master consensus matrix",
         "tree": tree_resp["sha"],
+        "parents": parents,
     })
     try:
         request("PATCH", f"/repos/{OWNER}/{REPO}/git/refs/heads/{branch}", {

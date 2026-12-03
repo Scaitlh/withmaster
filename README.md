@@ -54,6 +54,9 @@ python scripts/fetch_13f.py
 `.github/workflows/update-data.yml` 每天自动运行一次并提交数据快照；
 `.github/workflows/deploy.yml` 在推送到 `main` 后自动构建并发布 GitHub Pages。
 
+> 首次使用需要到仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**，
+> 之后每次推送都会自动发布。在线地址形如 `https://Scaitlh.github.io/withmaster/`。
+
 ### 添加更多大师
 
 编辑 `scripts/gurus_config.json`，增加一条记录：
