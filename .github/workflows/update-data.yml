@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   sync:
@@ -26,9 +27,18 @@ jobs:
         run: python scripts/fetch_13f.py
 
       - name: Commit data snapshot
+        id: commit
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: 'chore: sync 13F snapshot [skip ci]'
+          commit_message: 'chore: sync 13F snapshot'
           file_pattern: public/data/*.json
           commit_user_name: withmaster-bot
           commit_user_email: bot@users.noreply.github.com
+
+      # Commits made with GITHUB_TOKEN do not trigger other workflows by design.
+      # Dispatch the deploy explicitly so new data actually reaches the site.
+      - name: Redeploy site after data change
+        if: steps.commit.outputs.changes_detected == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy.yml --ref main

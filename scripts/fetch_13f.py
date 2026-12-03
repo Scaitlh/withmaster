@@ -669,6 +669,15 @@ def main() -> None:
         time.sleep(0.45)
     gurus.sort(key=lambda g: g["totalValue"], reverse=True)
 
+    # Safety valve: a SEC rate-limit outage must never overwrite a good snapshot
+    # with a partial/empty one. Keep the previous data and fail the job instead.
+    minimum = max(3, len(cfg) // 2)
+    if len(gurus) < minimum:
+        raise SystemExit(
+            f"Only {len(gurus)}/{len(cfg)} gurus fetched (need >= {minimum}). "
+            "Keeping existing snapshot; no files were overwritten."
+        )
+
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     most_recent = max((g["reportDate"] for g in gurus), default="")
     snapshot = {
