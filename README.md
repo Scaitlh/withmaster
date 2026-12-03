@@ -51,11 +51,16 @@ python scripts/fetch_13f.py
 5. 与上一季度对比，计算新建仓 / 增持 / 减持 / 清仓
 6. 输出 `public/data/*.json`（大师、共识矩阵、股票、板块流向、元数据）
 
-`.github/workflows/update-data.yml` 每天自动运行一次并提交数据快照；
-`.github/workflows/deploy.yml` 在推送到 `main` 后自动构建并发布 GitHub Pages。
+`.github/workflows/update-data.yml` 每天自动运行一次：**抓取 → 提交 → 构建 → 发布到 Cloudflare Pages**，
+全部在同一次运行里完成，不依赖跨工作流触发或 webhook。
+`.github/workflows/deploy.yml` 在推送到 `main` 后同样自动构建并发布。
 
-> 首次使用需要到仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**，
-> 之后每次推送都会自动发布。在线地址形如 `https://Scaitlh.github.io/withmaster/`。
+> 首次使用需要在仓库 **Settings → Secrets and variables → Actions** 添加两个 secret：
+> - `CLOUDFLARE_API_TOKEN`：Cloudflare API Token，权限 `Account / Cloudflare Pages: Edit`
+> - `CLOUDFLARE_ACCOUNT_ID`：Cloudflare 账户 ID（Dashboard 右侧栏可见）
+>
+> 工作流会自动创建名为 `withmaster` 的 Pages 项目，无需在 Cloudflare 侧连接 GitHub 仓库。
+> 在线地址形如 `https://withmaster.pages.dev/`。
 
 ### 添加更多大师
 
